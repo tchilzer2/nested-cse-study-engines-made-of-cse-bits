@@ -1,9 +1,9 @@
-# Nested CSE study: engines made of CSE bits
+﻿# Nested CSE study: engines made of CSE bits
 
 ## Report 1: initial testing
 
 **Idea:** Thomas Michael Chilzer Jr. · **Engine, experiments and report:** Claude (Anthropic, Claude Opus 5.5), AI
-contributor, directed and reviewed by the author · **Date:** 2026-12-10 · **Version:** v0.1.0
+contributor, directed and reviewed by the author · **Date:** 2026-12-10 · **Version:** v0.1.0 · **DOI:** [10.5281/zenodo.25096177](https://doi.org/10.5281/zenodo.25096177) (all versions: [10.5281/zenodo.25096176](https://doi.org/10.5281/zenodo.25096176))
 
 **Status: exploratory.** No predictions were written down before these runs. This report is a first look, meant to
 find out whether the idea works and what is worth testing properly. From the next step on, every test is
