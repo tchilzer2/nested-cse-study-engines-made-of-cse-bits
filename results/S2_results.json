@@ -1,0 +1,131 @@
+{
+ "smoke": false,
+ "B1": {
+  "vectors": 20000,
+  "mode0": 10000,
+  "ticks_0_or_2": 20000,
+  "agree": 20000,
+  "two_state": 6750,
+  "mode1": 10000
+ },
+ "B2": [
+  {
+   "parts": [
+    "pair_7_19",
+    "inner_7_97_17"
+   ],
+   "L": 288,
+   "vectors": 1728,
+   "histogram": {
+    "0": 1152,
+    "2": 576
+   },
+   "predicted_two_state": 576,
+   "ok": true
+  },
+  {
+   "parts": [
+    "pair_7_19",
+    "triple_17_19_97"
+   ],
+   "L": 288,
+   "vectors": 5184,
+   "histogram": {
+    "0": 4608,
+    "2": 576
+   },
+   "predicted_two_state": 576,
+   "ok": true
+  },
+  {
+   "parts": [
+    "inner_7_97_17",
+    "triple_17_19_97"
+   ],
+   "L": 288,
+   "vectors": 27648,
+   "histogram": {
+    "0": 27072,
+    "2": 576
+   },
+   "predicted_two_state": 576,
+   "ok": true
+  },
+  {
+   "parts": [
+    "triple_17_19_97",
+    "quad_17_19_97_193"
+   ],
+   "L": 576,
+   "vectors": 165888,
+   "histogram": {
+    "0": 164736,
+    "2": 1152
+   },
+   "predicted_two_state": 1152,
+   "ok": true
+  },
+  {
+   "parts": [
+    "pair_7_19",
+    "inner_7_97_17",
+    "triple_17_19_97"
+   ],
+   "L": 288,
+   "vectors": 497664,
+   "histogram": {
+    "0": 496512,
+    "2": 1152
+   },
+   "predicted_two_state": 1152,
+   "ok": true
+  },
+  {
+   "parts": [
+    "pair_7_19",
+    "inner_7_97_17",
+    "triple_17_19_97",
+    "quad_17_19_97_193"
+   ],
+   "L": 576,
+   "vectors": 286654464,
+   "histogram": {
+    "0": 286649856,
+    "2": 4608
+   },
+   "predicted_two_state": 4608,
+   "ok": true
+  }
+ ],
+ "sample": {
+  "trees": 400,
+  "trees_distinct": 301,
+  "depth2": 100,
+  "B3_writes": 12820,
+  "B3_two_state": 12820,
+  "B3_flip_exact": 12820,
+  "smaller_valid": 400,
+  "smaller_B4_checks": 1347576,
+  "smaller_B4_bad": 0,
+  "smaller_B5_clean": 400,
+  "smaller_B6": 400,
+  "smaller_B7": 400,
+  "smaller_distinct_all_pass": 301,
+  "first-unit_valid": 400,
+  "first-unit_B4_checks": 1347576,
+  "first-unit_B4_bad": 0,
+  "first-unit_B5_clean": 400,
+  "first-unit_B6": 400,
+  "first-unit_B7": 400,
+  "first-unit_distinct_all_pass": 301,
+  "distinct_B3_pass": 301,
+  "depth3": 100,
+  "depth4": 100,
+  "depth5": 100,
+  "trees_repeats": 99,
+  "smaller_repeats_all_pass": 99,
+  "first-unit_repeats_all_pass": 99,
+  "repeats_B3_pass": 99
+ },
+ "seconds": 246.8
+}

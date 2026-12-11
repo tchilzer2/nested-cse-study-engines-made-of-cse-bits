@@ -9,6 +9,13 @@ Everyone who helps this work is credited by name. This file is where that credit
 | **Thomas Michael Chilzer Jr.** (author) | The idea of this study: an engine that builds many CSE bits, each of them a little CSE of its own. The Chilzer State Engine, its planes, parts, CQClocks and CQBlocks, the Hit rule, Theorem 2 and the Auxiliary Control (earlier work). The decision to make this a thorough, pre-registered investigation in its own open repository; every decision on what to test, publish and license; review of the report |
 | **Claude** (Anthropic, Claude Opus 5.5), AI contributor | The nested engine's definition (writable nesting, bottom-up build, bit order, labelling rule), all code (`ncse/nested.py`, experiments, tests, report checker), the experiments E0 to E4, the analysis (locality, GF(2) algebra, time bits, shapers, labelling and coupling-order controls), the charts and this report, directed and reviewed by the author |
 
+## Step 2: proofs of bit conservation and the locality law (v0.2.0)
+
+| Who | What |
+|---|---|
+| **Thomas Michael Chilzer Jr.** (author) | Theorem 2, on which every proof rests (earlier work). The choice of Step 2 and the rule that its predictions are committed before any test; the go-ahead and review |
+| **Claude** (Anthropic, Claude Opus 5.5), AI contributor | The theorems and their proofs (PROOFS_STEP2.md), the predictions B1 to B8, the test script and checker, the run and RESULTS_STEP2.md, directed and reviewed by the author |
+
 The work this builds on is cited in the report (Section 7): the node research, the Rotational Relationship Lab parts
 1 to 3, CQBlocks and CSE Applied, all by the author.
 

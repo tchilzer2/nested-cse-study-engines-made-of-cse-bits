@@ -1,0 +1,72 @@
+{
+ "smoke": true,
+ "B1": {
+  "vectors": 500,
+  "mode0": 250,
+  "ticks_0_or_2": 500,
+  "agree": 500,
+  "two_state": 175,
+  "mode1": 250
+ },
+ "B2": [
+  {
+   "parts": [
+    "pair_7_19",
+    "inner_7_97_17"
+   ],
+   "L": 288,
+   "vectors": 1728,
+   "histogram": {
+    "0": 1152,
+    "2": 576
+   },
+   "predicted_two_state": 576,
+   "ok": true
+  },
+  {
+   "parts": [
+    "pair_7_19",
+    "triple_17_19_97"
+   ],
+   "L": 288,
+   "vectors": 5184,
+   "histogram": {
+    "0": 4608,
+    "2": 576
+   },
+   "predicted_two_state": 576,
+   "ok": true
+  }
+ ],
+ "sample": {
+  "trees": 8,
+  "trees_distinct": 7,
+  "depth2": 2,
+  "B3_writes": 296,
+  "B3_two_state": 296,
+  "B3_flip_exact": 296,
+  "smaller_valid": 8,
+  "smaller_B4_checks": 26880,
+  "smaller_B4_bad": 0,
+  "smaller_B5_clean": 8,
+  "smaller_B6": 8,
+  "smaller_B7": 8,
+  "smaller_distinct_all_pass": 7,
+  "first-unit_valid": 8,
+  "first-unit_B4_checks": 26880,
+  "first-unit_B4_bad": 0,
+  "first-unit_B5_clean": 8,
+  "first-unit_B6": 8,
+  "first-unit_B7": 8,
+  "first-unit_distinct_all_pass": 7,
+  "distinct_B3_pass": 7,
+  "depth3": 2,
+  "depth4": 2,
+  "depth5": 2,
+  "trees_repeats": 1,
+  "smaller_repeats_all_pass": 1,
+  "first-unit_repeats_all_pass": 1,
+  "repeats_B3_pass": 1
+ },
+ "seconds": 5.1
+}

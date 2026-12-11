@@ -1,7 +1,7 @@
 ﻿cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Nested CSE study: engines made of CSE bits. Report 1: initial testing"
-version: "v0.1.0"
+version: "v0.2.0"
 date-released: 2026-12-10
 doi: 10.5281/zenodo.25096176
 url: "https://github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits"

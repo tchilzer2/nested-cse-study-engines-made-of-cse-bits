@@ -12,8 +12,8 @@ bit for every part after the first. What happens when every one of those bits is
 | Step | What it is | Predictions (written first) | Results | Status |
 |---|---|---|---|---|
 | Report 1 | Initial testing: does a CSE of little CSEs work, and what changes? 300 random trees, every write pattern, against the flat CSE | none (exploratory) | [REPORT_INITIAL_TESTING.md](REPORT_INITIAL_TESTING.md) | done |
-| Step 2 | Prove bit conservation and the locality law | to be committed before any test | - | next |
-| Step 3 | Pin down the AND: test the carry explanation, then place an AND on chosen bits | to be committed before any test | - | planned |
+| Step 2 | Prove bit conservation and the locality law | [PREDICTIONS_STEP2.md](PREDICTIONS_STEP2.md) (committed before any test) | [PROOFS_STEP2.md](PROOFS_STEP2.md), [RESULTS_STEP2.md](RESULTS_STEP2.md) | done (v0.2.0): proved; 8 of 8 predictions passed |
+| Step 3 | Pin down the AND: test the carry explanation, then place an AND on chosen bits | to be committed before any test | - | next |
 
 ## In plain words
 
