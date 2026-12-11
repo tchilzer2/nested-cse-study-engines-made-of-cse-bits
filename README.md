@@ -3,7 +3,7 @@
 *An investigation by Thomas Michael Chilzer Jr. (Chilzer Quantum Labs). The Chilzer State Engine (CSE) gains a write
 bit for every part after the first. What happens when every one of those bits is itself a little CSE?*
 
-**DOI** [10.5281/zenodo.25096176](https://doi.org/10.5281/zenodo.25096176) (all versions; v0.1.0: [10.5281/zenodo.25096177](https://doi.org/10.5281/zenodo.25096177))
+**DOI** [10.5281/zenodo.25096176](https://doi.org/10.5281/zenodo.25096176) (all versions; v0.2.0: [10.5281/zenodo.25096690](https://doi.org/10.5281/zenodo.25096690); v0.1.0: [10.5281/zenodo.25096177](https://doi.org/10.5281/zenodo.25096177))
 · **Code** [github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits](https://github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits)
 · **Cite** [CITATION.cff](CITATION.cff) · **Who did what** [CONTRIBUTIONS.md](CONTRIBUTIONS.md)
 
