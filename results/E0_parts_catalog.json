@@ -1,0 +1,4056 @@
+[
+ {
+  "name": "7core",
+  "family": "11-plane",
+  "source": "certificate",
+  "nodes_used": [
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 7,
+    "dial": 0,
+    "m": 6,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 61,
+    "dial": 0,
+    "m": 60,
+    "v2_m": 2,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 3137,
+    "dial": 0,
+    "m": 3136,
+    "v2_m": 6,
+    "delta": 30,
+    "p_mod_4": 1
+   },
+   {
+    "p": 7057,
+    "dial": 0,
+    "m": 7056,
+    "v2_m": 4,
+    "delta": -48,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1153,
+    "dial": 0,
+    "m": 1152,
+    "v2_m": 7,
+    "delta": -12,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 11,
+  "T": 846720,
+  "v2_T": 7,
+  "N": 2,
+  "ticks": [
+   107297,
+   530657
+  ],
+  "class_words": [
+   "10000110111",
+   "10000110110"
+  ],
+  "flip_set": [
+   10
+  ],
+  "parity_readout": 38544
+ },
+ {
+  "name": "17core",
+  "family": "11-plane",
+  "source": "certificate",
+  "nodes_used": [
+   "17core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 0,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 337,
+    "dial": 0,
+    "m": 336,
+    "v2_m": 4,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 193,
+    "dial": 0,
+    "m": 192,
+    "v2_m": 6,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 2017,
+    "dial": 0,
+    "m": 2016,
+    "v2_m": 5,
+    "delta": -20,
+    "p_mod_4": 1
+   },
+   {
+    "p": 257,
+    "dial": 0,
+    "m": 256,
+    "v2_m": 8,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 0,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 541,
+    "dial": 0,
+    "m": 540,
+    "v2_m": 2,
+    "delta": -28,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 0,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   },
+   {
+    "p": 487,
+    "dial": 0,
+    "m": 486,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 4051,
+    "dial": 0,
+    "m": 4050,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   }
+  ],
+  "size": 11,
+  "T": 10886400,
+  "v2_T": 8,
+  "N": 2,
+  "ticks": [
+   3667177,
+   9110377
+  ],
+  "class_words": [
+   "10111111111",
+   "10111011111"
+  ],
+  "flip_set": [
+   5
+  ],
+  "parity_readout": 281070
+ },
+ {
+  "name": "23core",
+  "family": "11-plane",
+  "source": "certificate",
+  "nodes_used": [
+   "23core"
+  ],
+  "planes": [
+   {
+    "p": 23,
+    "dial": 0,
+    "m": 22,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 229,
+    "dial": 0,
+    "m": 228,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 571,
+    "dial": 0,
+    "m": 570,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 181,
+    "dial": 0,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 2971,
+    "dial": 0,
+    "m": 2970,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 11287,
+    "dial": 0,
+    "m": 11286,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 1621,
+    "dial": 0,
+    "m": 1620,
+    "v2_m": 2,
+    "delta": -52,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1783,
+    "dial": 0,
+    "m": 1782,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 30781,
+    "dial": 0,
+    "m": 30780,
+    "v2_m": 2,
+    "delta": -240,
+    "p_mod_4": 1
+   },
+   {
+    "p": 26731,
+    "dial": 0,
+    "m": 26730,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 46171,
+    "dial": 0,
+    "m": 46170,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   }
+  ],
+  "size": 11,
+  "T": 1015740,
+  "v2_T": 2,
+  "N": 2,
+  "ticks": [
+   161512,
+   669382
+  ],
+  "class_words": [
+   "00100011001",
+   "01110001101"
+  ],
+  "flip_set": [
+   1,
+   3,
+   6,
+   8
+  ],
+  "parity_readout": -161700
+ },
+ {
+  "name": "7extended",
+  "family": "14-plane",
+  "source": "certificate",
+  "nodes_used": [
+   "7extended"
+  ],
+  "planes": [
+   {
+    "p": 7,
+    "dial": 0,
+    "m": 6,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 61,
+    "dial": 0,
+    "m": 60,
+    "v2_m": 2,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 3137,
+    "dial": 0,
+    "m": 3136,
+    "v2_m": 6,
+    "delta": 30,
+    "p_mod_4": 1
+   },
+   {
+    "p": 7057,
+    "dial": 0,
+    "m": 7056,
+    "v2_m": 4,
+    "delta": -48,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1153,
+    "dial": 0,
+    "m": 1152,
+    "v2_m": 7,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 257,
+    "dial": 0,
+    "m": 256,
+    "v2_m": 8,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 2113,
+    "dial": 0,
+    "m": 2112,
+    "v2_m": 6,
+    "delta": -20,
+    "p_mod_4": 1
+   },
+   {
+    "p": 2483713,
+    "dial": 0,
+    "m": 2483712,
+    "v2_m": 9,
+    "delta": -584,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 14,
+  "T": 37255680,
+  "v2_T": 9,
+  "N": 2,
+  "ticks": [
+   17888417,
+   36516257
+  ],
+  "class_words": [
+   "10000110111001",
+   "10000110111000"
+  ],
+  "flip_set": [
+   13
+  ],
+  "parity_readout": 2207556
+ },
+ {
+  "name": "17extended",
+  "family": "14-plane",
+  "source": "certificate",
+  "nodes_used": [
+   "17extended"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 0,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 337,
+    "dial": 0,
+    "m": 336,
+    "v2_m": 4,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 193,
+    "dial": 0,
+    "m": 192,
+    "v2_m": 6,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 2017,
+    "dial": 0,
+    "m": 2016,
+    "v2_m": 5,
+    "delta": -20,
+    "p_mod_4": 1
+   },
+   {
+    "p": 257,
+    "dial": 0,
+    "m": 256,
+    "v2_m": 8,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 0,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 541,
+    "dial": 0,
+    "m": 540,
+    "v2_m": 2,
+    "delta": -28,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 0,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   },
+   {
+    "p": 487,
+    "dial": 0,
+    "m": 486,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 4051,
+    "dial": 0,
+    "m": 4050,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 86017,
+    "dial": 0,
+    "m": 86016,
+    "v2_m": 12,
+    "delta": -224,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1990657,
+    "dial": 0,
+    "m": 1990656,
+    "v2_m": 13,
+    "delta": -544,
+    "p_mod_4": 1
+   },
+   {
+    "p": 147457,
+    "dial": 0,
+    "m": 147456,
+    "v2_m": 14,
+    "delta": -192,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 14,
+  "T": 696729600,
+  "v2_T": 14,
+  "N": 2,
+  "ticks": [
+   166963177,
+   515327977
+  ],
+  "class_words": [
+   "10111111111101",
+   "10111111111100"
+  ],
+  "flip_set": [
+   13
+  ],
+  "parity_readout": 15076480
+ },
+ {
+  "name": "23extended",
+  "family": "14-plane",
+  "source": "certificate",
+  "nodes_used": [
+   "23extended"
+  ],
+  "planes": [
+   {
+    "p": 23,
+    "dial": 0,
+    "m": 22,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 229,
+    "dial": 0,
+    "m": 228,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 571,
+    "dial": 0,
+    "m": 570,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 181,
+    "dial": 0,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 2971,
+    "dial": 0,
+    "m": 2970,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 11287,
+    "dial": 0,
+    "m": 11286,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 1621,
+    "dial": 0,
+    "m": 1620,
+    "v2_m": 2,
+    "delta": -52,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1783,
+    "dial": 0,
+    "m": 1782,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 30781,
+    "dial": 0,
+    "m": 30780,
+    "v2_m": 2,
+    "delta": -240,
+    "p_mod_4": 1
+   },
+   {
+    "p": 26731,
+    "dial": 0,
+    "m": 26730,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 46171,
+    "dial": 0,
+    "m": 46170,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 30097,
+    "dial": 0,
+    "m": 30096,
+    "v2_m": 4,
+    "delta": -76,
+    "p_mod_4": 1
+   },
+   {
+    "p": 16417,
+    "dial": 0,
+    "m": 16416,
+    "v2_m": 5,
+    "delta": -68,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1217,
+    "dial": 0,
+    "m": 1216,
+    "v2_m": 6,
+    "delta": 18,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 14,
+  "T": 16251840,
+  "v2_T": 6,
+  "N": 2,
+  "ticks": [
+   7271692,
+   15397612
+  ],
+  "class_words": [
+   "00100011001010",
+   "00100011001011"
+  ],
+  "flip_set": [
+   13
+  ],
+  "parity_readout": -2454990
+ },
+ {
+  "name": "7core_7",
+  "family": "7-plane",
+  "source": "certificate",
+  "nodes_used": [
+   "7core_7"
+  ],
+  "planes": [
+   {
+    "p": 7,
+    "dial": 0,
+    "m": 6,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   }
+  ],
+  "size": 7,
+  "T": 6048,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   1457,
+   4481
+  ],
+  "class_words": [
+   "1000000",
+   "1000010"
+  ],
+  "flip_set": [
+   5
+  ],
+  "parity_readout": 1128
+ },
+ {
+  "name": "17core_7",
+  "family": "7-plane",
+  "source": "certificate",
+  "nodes_used": [
+   "17core_7"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 0,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 337,
+    "dial": 0,
+    "m": 336,
+    "v2_m": 4,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 193,
+    "dial": 0,
+    "m": 192,
+    "v2_m": 6,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 2017,
+    "dial": 0,
+    "m": 2016,
+    "v2_m": 5,
+    "delta": -20,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 0,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 0,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 7,
+  "T": 36288,
+  "v2_T": 6,
+  "N": 2,
+  "ticks": [
+   2089,
+   20233
+  ],
+  "class_words": [
+   "1011111",
+   "1010111"
+  ],
+  "flip_set": [
+   3
+  ],
+  "parity_readout": 1968
+ },
+ {
+  "name": "23shared_7",
+  "family": "7-plane",
+  "source": "certificate",
+  "nodes_used": [
+   "23shared_7"
+  ],
+  "planes": [
+   {
+    "p": 23,
+    "dial": 0,
+    "m": 22,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 0,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 337,
+    "dial": 0,
+    "m": 336,
+    "v2_m": 4,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 193,
+    "dial": 0,
+    "m": 192,
+    "v2_m": 6,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 2017,
+    "dial": 0,
+    "m": 2016,
+    "v2_m": 5,
+    "delta": -20,
+    "p_mod_4": 1
+   },
+   {
+    "p": 2113,
+    "dial": 0,
+    "m": 2112,
+    "v2_m": 6,
+    "delta": -20,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 7,
+  "T": 44352,
+  "v2_T": 6,
+  "N": 2,
+  "ticks": [
+   2089,
+   24265
+  ],
+  "class_words": [
+   "1101110",
+   "1101011"
+  ],
+  "flip_set": [
+   4,
+   6
+  ],
+  "parity_readout": 3628
+ },
+ {
+  "name": "pair_7_19",
+  "family": "small",
+  "source": "Phase 3 (only two-state pair below 10^6)",
+  "nodes_used": [],
+  "planes": [
+   {
+    "p": 7,
+    "dial": 0,
+    "m": 6,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 19,
+    "dial": 1,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   }
+  ],
+  "size": 2,
+  "T": 18,
+  "v2_T": 1,
+  "N": 2,
+  "ticks": [
+   5,
+   14
+  ],
+  "class_words": [
+   "11",
+   "00"
+  ],
+  "flip_set": [
+   0,
+   1
+  ],
+  "parity_readout": 0
+ },
+ {
+  "name": "triple_17_19_97",
+  "family": "small",
+  "source": "Phase 1 dial lock",
+  "nodes_used": [],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 97,
+    "dial": 12,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 3,
+  "T": 288,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   96,
+   240
+  ],
+  "class_words": [
+   "110",
+   "111"
+  ],
+  "flip_set": [
+   2
+  ],
+  "parity_readout": 24
+ },
+ {
+  "name": "quad_17_19_97_193",
+  "family": "small",
+  "source": "node research (minimal 4-plane node)",
+  "nodes_used": [],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 193,
+    "dial": 0,
+    "m": 192,
+    "v2_m": 6,
+    "delta": -8,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 4,
+  "T": 576,
+  "v2_T": 6,
+  "N": 2,
+  "ticks": [
+   204,
+   492
+  ],
+  "class_words": [
+   "1100",
+   "1101"
+  ],
+  "flip_set": [
+   3
+  ],
+  "parity_readout": 24
+ },
+ {
+  "name": "inner_7_97_17",
+  "family": "inner",
+  "source": "Phase 4 E28b (smallest inner node with 7)",
+  "nodes_used": [
+   "7core",
+   "17core"
+  ],
+  "planes": [
+   {
+    "p": 7,
+    "dial": 0,
+    "m": 6,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 17,
+    "dial": 52040,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 3,
+  "T": 96,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   17,
+   65
+  ],
+  "class_words": [
+   "101",
+   "111"
+  ],
+  "flip_set": [
+   1
+  ],
+  "parity_readout": 8
+ },
+ {
+  "name": "inner5_17_19_61_97_181",
+  "family": "inner",
+  "source": "Phase 4 E30 (5-plane minimal)",
+  "nodes_used": [
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 61,
+    "dial": 0,
+    "m": 60,
+    "v2_m": 2,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 5,
+  "T": 1440,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   17,
+   737
+  ],
+  "class_words": [
+   "00100",
+   "00110"
+  ],
+  "flip_set": [
+   3
+  ],
+  "parity_readout": 24
+ },
+ {
+  "name": "inner5_17_19_97_109_1297",
+  "family": "inner",
+  "source": "Phase 4 E30 (5-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 5,
+  "T": 2592,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   593,
+   1889
+  ],
+  "class_words": [
+   "00001",
+   "00101"
+  ],
+  "flip_set": [
+   2
+  ],
+  "parity_readout": -120
+ },
+ {
+  "name": "inner5_17_19_109_433_1297",
+  "family": "inner",
+  "source": "Phase 4 E30 (5-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 5,
+  "T": 1296,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   593,
+   1241
+  ],
+  "class_words": [
+   "00011",
+   "10000"
+  ],
+  "flip_set": [
+   0,
+   3,
+   4
+  ],
+  "parity_readout": -30
+ },
+ {
+  "name": "inner5_17_29_97_193_337",
+  "family": "inner",
+  "source": "Phase 4 E30 (5-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 193,
+    "dial": 52040,
+    "m": 192,
+    "v2_m": 6,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 337,
+    "dial": 52040,
+    "m": 336,
+    "v2_m": 4,
+    "delta": -12,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 5,
+  "T": 1344,
+  "v2_T": 6,
+  "N": 2,
+  "ticks": [
+   449,
+   1121
+  ],
+  "class_words": [
+   "00101",
+   "00111"
+  ],
+  "flip_set": [
+   3
+  ],
+  "parity_readout": 296
+ },
+ {
+  "name": "inner5_19_61_109_181_1621",
+  "family": "inner",
+  "source": "Phase 4 E30 (5-plane minimal)",
+  "nodes_used": [
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 61,
+    "dial": 0,
+    "m": 60,
+    "v2_m": 2,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1621,
+    "dial": 1835,
+    "m": 1620,
+    "v2_m": 2,
+    "delta": -52,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 5,
+  "T": 1620,
+  "v2_T": 2,
+  "N": 2,
+  "ticks": [
+   107,
+   917
+  ],
+  "class_words": [
+   "00110",
+   "01001"
+  ],
+  "flip_set": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "parity_readout": -236
+ },
+ {
+  "name": "inner5_19_109_181_541_1621",
+  "family": "inner",
+  "source": "Phase 4 E30 (5-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 541,
+    "dial": 52040,
+    "m": 540,
+    "v2_m": 2,
+    "delta": -28,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1621,
+    "dial": 1835,
+    "m": 1620,
+    "v2_m": 2,
+    "delta": -52,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 5,
+  "T": 1620,
+  "v2_T": 2,
+  "N": 2,
+  "ticks": [
+   107,
+   917
+  ],
+  "class_words": [
+   "01100",
+   "00011"
+  ],
+  "flip_set": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "parity_readout": -104
+ },
+ {
+  "name": "inner6_17_19_29_113_379_433",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 52040,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 3024,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   1457,
+   2969
+  ],
+  "class_words": [
+   "000001",
+   "100100"
+  ],
+  "flip_set": [
+   0,
+   3,
+   5
+  ],
+  "parity_readout": 1132
+ },
+ {
+  "name": "inner6_17_19_61_97_109_1621",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 61,
+    "dial": 0,
+    "m": 60,
+    "v2_m": 2,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1621,
+    "dial": 1835,
+    "m": 1620,
+    "v2_m": 2,
+    "delta": -52,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 12960,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   5777,
+   12257
+  ],
+  "class_words": [
+   "001001",
+   "001101"
+  ],
+  "flip_set": [
+   3
+  ],
+  "parity_readout": -1672
+ },
+ {
+  "name": "inner6_17_19_61_97_1297_1621",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 61,
+    "dial": 0,
+    "m": 60,
+    "v2_m": 2,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1621,
+    "dial": 1835,
+    "m": 1620,
+    "v2_m": 2,
+    "delta": -52,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 12960,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   5777,
+   12257
+  ],
+  "class_words": [
+   "001011",
+   "001111"
+  ],
+  "flip_set": [
+   3
+  ],
+  "parity_readout": -472
+ },
+ {
+  "name": "inner6_17_19_61_109_181_433",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 61,
+    "dial": 0,
+    "m": 60,
+    "v2_m": 2,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 2160,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   377,
+   1457
+  ],
+  "class_words": [
+   "101000",
+   "001001"
+  ],
+  "flip_set": [
+   0,
+   5
+  ],
+  "parity_readout": -154
+ },
+ {
+  "name": "inner6_17_19_61_109_181_1297",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 61,
+    "dial": 0,
+    "m": 60,
+    "v2_m": 2,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 6480,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   2537,
+   5777
+  ],
+  "class_words": [
+   "101000",
+   "001001"
+  ],
+  "flip_set": [
+   0,
+   5
+  ],
+  "parity_readout": -462
+ },
+ {
+  "name": "inner6_17_19_97_109_193_433",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 193,
+    "dial": 52040,
+    "m": 192,
+    "v2_m": 6,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 1728,
+  "v2_T": 6,
+  "N": 2,
+  "ticks": [
+   161,
+   1025
+  ],
+  "class_words": [
+   "001011",
+   "001001"
+  ],
+  "flip_set": [
+   4
+  ],
+  "parity_readout": -152
+ },
+ {
+  "name": "inner6_17_19_97_181_433_541",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 541,
+    "dial": 52040,
+    "m": 540,
+    "v2_m": 2,
+    "delta": -28,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 4320,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   1457,
+   3617
+  ],
+  "class_words": [
+   "000011",
+   "001011"
+  ],
+  "flip_set": [
+   2
+  ],
+  "parity_readout": 344
+ },
+ {
+  "name": "inner6_17_19_109_181_433_541",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 541,
+    "dial": 52040,
+    "m": 540,
+    "v2_m": 2,
+    "delta": -28,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 2160,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   377,
+   1457
+  ],
+  "class_words": [
+   "100001",
+   "000011"
+  ],
+  "flip_set": [
+   0,
+   4
+  ],
+  "parity_readout": 22
+ },
+ {
+  "name": "inner6_17_19_109_181_541_1297",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 541,
+    "dial": 52040,
+    "m": 540,
+    "v2_m": 2,
+    "delta": -28,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 6480,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   2537,
+   5777
+  ],
+  "class_words": [
+   "100010",
+   "000011"
+  ],
+  "flip_set": [
+   0,
+   5
+  ],
+  "parity_readout": 66
+ },
+ {
+  "name": "inner6_17_19_109_193_257_1297",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 193,
+    "dial": 52040,
+    "m": 192,
+    "v2_m": 6,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 257,
+    "dial": 52040,
+    "m": 256,
+    "v2_m": 8,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 20736,
+  "v2_T": 8,
+  "N": 2,
+  "ticks": [
+   7073,
+   17441
+  ],
+  "class_words": [
+   "000111",
+   "000101"
+  ],
+  "flip_set": [
+   4
+  ],
+  "parity_readout": -474
+ },
+ {
+  "name": "inner6_17_29_113_193_257_337",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 52040,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 193,
+    "dial": 52040,
+    "m": 192,
+    "v2_m": 6,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 257,
+    "dial": 52040,
+    "m": 256,
+    "v2_m": 8,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 337,
+    "dial": 52040,
+    "m": 336,
+    "v2_m": 4,
+    "delta": -12,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 5376,
+  "v2_T": 8,
+  "N": 2,
+  "ticks": [
+   2465,
+   5153
+  ],
+  "class_words": [
+   "000111",
+   "000101"
+  ],
+  "flip_set": [
+   4
+  ],
+  "parity_readout": 1822
+ },
+ {
+  "name": "inner6_17_61_97_109_181_1621",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 61,
+    "dial": 0,
+    "m": 60,
+    "v2_m": 2,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1621,
+    "dial": 1835,
+    "m": 1620,
+    "v2_m": 2,
+    "delta": -52,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 12960,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   5777,
+   12257
+  ],
+  "class_words": [
+   "010001",
+   "011001"
+  ],
+  "flip_set": [
+   2
+  ],
+  "parity_readout": -808
+ },
+ {
+  "name": "inner6_17_61_97_181_433_541",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 61,
+    "dial": 0,
+    "m": 60,
+    "v2_m": 2,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 541,
+    "dial": 52040,
+    "m": 540,
+    "v2_m": 2,
+    "delta": -28,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 4320,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   1457,
+   3617
+  ],
+  "class_words": [
+   "010011",
+   "011011"
+  ],
+  "flip_set": [
+   2
+  ],
+  "parity_readout": -232
+ },
+ {
+  "name": "inner6_17_109_181_433_541_1621",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 541,
+    "dial": 52040,
+    "m": 540,
+    "v2_m": 2,
+    "delta": -28,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1621,
+    "dial": 1835,
+    "m": 1620,
+    "v2_m": 2,
+    "delta": -52,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 6480,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   2537,
+   5777
+  ],
+  "class_words": [
+   "100011",
+   "000111"
+  ],
+  "flip_set": [
+   0,
+   3
+  ],
+  "parity_readout": 274
+ },
+ {
+  "name": "inner6_17_109_181_541_1297_1621",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 17,
+    "dial": 0,
+    "m": 16,
+    "v2_m": 4,
+    "delta": 2,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 541,
+    "dial": 52040,
+    "m": 540,
+    "v2_m": 2,
+    "delta": -28,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1621,
+    "dial": 1835,
+    "m": 1620,
+    "v2_m": 2,
+    "delta": -52,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 6480,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   2537,
+   5777
+  ],
+  "class_words": [
+   "100101",
+   "000111"
+  ],
+  "flip_set": [
+   0,
+   4
+  ],
+  "parity_readout": 274
+ },
+ {
+  "name": "inner6_19_29_61_109_181_379",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 61,
+    "dial": 0,
+    "m": 60,
+    "v2_m": 2,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   }
+  ],
+  "size": 6,
+  "T": 3780,
+  "v2_T": 2,
+  "N": 2,
+  "ticks": [
+   1457,
+   3347
+  ],
+  "class_words": [
+   "001000",
+   "010110"
+  ],
+  "flip_set": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "parity_readout": 138
+ },
+ {
+  "name": "inner6_19_29_61_109_379_541",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 61,
+    "dial": 0,
+    "m": 60,
+    "v2_m": 2,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 541,
+    "dial": 52040,
+    "m": 540,
+    "v2_m": 2,
+    "delta": -28,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 3780,
+  "v2_T": 2,
+  "N": 2,
+  "ticks": [
+   1457,
+   3347
+  ],
+  "class_words": [
+   "001001",
+   "010100"
+  ],
+  "flip_set": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "parity_readout": -310
+ },
+ {
+  "name": "inner6_19_29_61_109_379_1621",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 61,
+    "dial": 0,
+    "m": 60,
+    "v2_m": 2,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 1621,
+    "dial": 1835,
+    "m": 1620,
+    "v2_m": 2,
+    "delta": -52,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 11340,
+  "v2_T": 2,
+  "N": 2,
+  "ticks": [
+   3347,
+   9017
+  ],
+  "class_words": [
+   "010100",
+   "001001"
+  ],
+  "flip_set": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "parity_readout": 22
+ },
+ {
+  "name": "inner6_19_29_97_109_113_433",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 52040,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 6048,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   1457,
+   4481
+  ],
+  "class_words": [
+   "000001",
+   "001001"
+  ],
+  "flip_set": [
+   2
+  ],
+  "parity_readout": 584
+ },
+ {
+  "name": "inner6_19_29_97_109_113_1297",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 52040,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 18144,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   4481,
+   13553
+  ],
+  "class_words": [
+   "001001",
+   "000001"
+  ],
+  "flip_set": [
+   2
+  ],
+  "parity_readout": 1752
+ },
+ {
+  "name": "inner6_19_29_97_109_337_1297",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 337,
+    "dial": 52040,
+    "m": 336,
+    "v2_m": 4,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 18144,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   4481,
+   13553
+  ],
+  "class_words": [
+   "001011",
+   "000011"
+  ],
+  "flip_set": [
+   2
+  ],
+  "parity_readout": 132
+ },
+ {
+  "name": "inner6_19_29_97_113_379_433",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 52040,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 6048,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   1457,
+   4481
+  ],
+  "class_words": [
+   "000001",
+   "001001"
+  ],
+  "flip_set": [
+   2
+  ],
+  "parity_readout": 1256
+ },
+ {
+  "name": "inner6_19_29_109_113_337_379",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 52040,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 337,
+    "dial": 52040,
+    "m": 336,
+    "v2_m": 4,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   }
+  ],
+  "size": 6,
+  "T": 3024,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   1457,
+   2969
+  ],
+  "class_words": [
+   "000010",
+   "000100"
+  ],
+  "flip_set": [
+   3,
+   4
+  ],
+  "parity_readout": 366
+ },
+ {
+  "name": "inner6_19_29_109_113_337_433",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 52040,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 337,
+    "dial": 52040,
+    "m": 336,
+    "v2_m": 4,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 3024,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   1457,
+   2969
+  ],
+  "class_words": [
+   "000011",
+   "000100"
+  ],
+  "flip_set": [
+   3,
+   4,
+   5
+  ],
+  "parity_readout": 310
+ },
+ {
+  "name": "inner6_19_29_109_113_379_433",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 52040,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 3024,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   1457,
+   2969
+  ],
+  "class_words": [
+   "000001",
+   "000100"
+  ],
+  "flip_set": [
+   3,
+   5
+  ],
+  "parity_readout": 418
+ },
+ {
+  "name": "inner6_19_29_109_113_433_1297",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 52040,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 9072,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   4481,
+   9017
+  ],
+  "class_words": [
+   "000011",
+   "000100"
+  ],
+  "flip_set": [
+   3,
+   4,
+   5
+  ],
+  "parity_readout": 1086
+ },
+ {
+  "name": "inner6_19_29_109_181_379_541",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "23core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 181,
+    "dial": 1835,
+    "m": 180,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 541,
+    "dial": 52040,
+    "m": 540,
+    "v2_m": 2,
+    "delta": -28,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 3780,
+  "v2_T": 2,
+  "N": 2,
+  "ticks": [
+   1457,
+   3347
+  ],
+  "class_words": [
+   "000001",
+   "011100"
+  ],
+  "flip_set": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "parity_readout": 446
+ },
+ {
+  "name": "inner6_19_29_109_337_379_1297",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 337,
+    "dial": 52040,
+    "m": 336,
+    "v2_m": 4,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 9072,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   4481,
+   9017
+  ],
+  "class_words": [
+   "000101",
+   "000000"
+  ],
+  "flip_set": [
+   3,
+   5
+  ],
+  "parity_readout": 444
+ },
+ {
+  "name": "inner6_19_29_109_337_433_1297",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 109,
+    "dial": 0,
+    "m": 108,
+    "v2_m": 2,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 337,
+    "dial": 52040,
+    "m": 336,
+    "v2_m": 4,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 9072,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   4481,
+   9017
+  ],
+  "class_words": [
+   "000111",
+   "000000"
+  ],
+  "flip_set": [
+   3,
+   4,
+   5
+  ],
+  "parity_readout": 276
+ },
+ {
+  "name": "inner6_19_29_113_379_433_1297",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 19,
+    "dial": 0,
+    "m": 18,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 52040,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 9072,
+  "v2_T": 4,
+  "N": 2,
+  "ticks": [
+   4481,
+   9017
+  ],
+  "class_words": [
+   "000011",
+   "001000"
+  ],
+  "flip_set": [
+   2,
+   4,
+   5
+  ],
+  "parity_readout": 2094
+ },
+ {
+  "name": "inner6_29_97_113_337_379_433",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 113,
+    "dial": 52040,
+    "m": 112,
+    "v2_m": 4,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 337,
+    "dial": 52040,
+    "m": 336,
+    "v2_m": 4,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 6048,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   1457,
+   4481
+  ],
+  "class_words": [
+   "000101",
+   "010101"
+  ],
+  "flip_set": [
+   1
+  ],
+  "parity_readout": 1040
+ },
+ {
+  "name": "inner6_29_97_337_379_433_1297",
+  "family": "inner",
+  "source": "Phase 4 E30 (6-plane minimal)",
+  "nodes_used": [
+   "17core",
+   "7core"
+  ],
+  "planes": [
+   {
+    "p": 29,
+    "dial": 0,
+    "m": 28,
+    "v2_m": 2,
+    "delta": 6,
+    "p_mod_4": 1
+   },
+   {
+    "p": 97,
+    "dial": 0,
+    "m": 96,
+    "v2_m": 5,
+    "delta": -4,
+    "p_mod_4": 1
+   },
+   {
+    "p": 337,
+    "dial": 52040,
+    "m": 336,
+    "v2_m": 4,
+    "delta": -12,
+    "p_mod_4": 1
+   },
+   {
+    "p": 379,
+    "dial": 0,
+    "m": 378,
+    "v2_m": 1,
+    "delta": 0,
+    "p_mod_4": 3
+   },
+   {
+    "p": 433,
+    "dial": 52040,
+    "m": 432,
+    "v2_m": 4,
+    "delta": -8,
+    "p_mod_4": 1
+   },
+   {
+    "p": 1297,
+    "dial": 52040,
+    "m": 1296,
+    "v2_m": 4,
+    "delta": -24,
+    "p_mod_4": 1
+   }
+  ],
+  "size": 6,
+  "T": 18144,
+  "v2_T": 5,
+  "N": 2,
+  "ticks": [
+   4481,
+   13553
+  ],
+  "class_words": [
+   "011011",
+   "001011"
+  ],
+  "flip_set": [
+   1
+  ],
+  "parity_readout": 1812
+ }
+]

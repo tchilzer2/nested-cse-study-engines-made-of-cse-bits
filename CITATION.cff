@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Nested CSE study: engines made of CSE bits. Report 1: initial testing"
+version: "v0.1.0"
+date-released: 2026-12-10
+url: "https://github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits"
+repository-code: "https://github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits"
+type: software
+authors:
+  - family-names: "Chilzer"
+    given-names: "Thomas Michael"
+    name-suffix: "Jr."
+license: "PolyForm-Noncommercial-1.0.0"
+keywords:
+  - Chilzer State Engine
+  - nested state engine
+  - full-reptend primes
+  - Chinese remainder theorem
+  - GF(2) algebraic normal form
+  - modular arithmetic
+references:
+  - type: software
+    title: "Building Blocks: CQClocks, CQBlocks and CSE (Chilzer State Engine)"
+    doi: 10.5281/zenodo.24908937
+    authors:
+      - family-names: "Chilzer"
+        given-names: "Thomas Michael"
+        name-suffix: "Jr."
+  - type: software
+    title: "Rotational Relationship Lab, part 2: the state engine (Phases 5-6)"
+    doi: 10.5281/zenodo.24791734
+    authors:
+      - family-names: "Chilzer"
+        given-names: "Thomas Michael"
+        name-suffix: "Jr."
+  - type: software
+    title: "Rotational Relationship Lab (part 1, Phases 1-4)"
+    doi: 10.5281/zenodo.24737534
+    authors:
+      - family-names: "Chilzer"
+        given-names: "Thomas Michael"
+        name-suffix: "Jr."
+  - type: software
+    title: "CSE Applied: putting the Chilzer State Engine to work on real problems"
+    doi: 10.5281/zenodo.25067203
+    authors:
+      - family-names: "Chilzer"
+        given-names: "Thomas Michael"
+        name-suffix: "Jr."

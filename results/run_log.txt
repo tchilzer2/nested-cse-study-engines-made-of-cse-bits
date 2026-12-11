@@ -1,0 +1,27 @@
+Nested CSE study, initial testing: full run
+2026-12-10 22:38:38 -0500
+
+python 3.14.3 (Windows 11, AMD64)
+numpy 2.5.5
+matplotlib 3.11.2
+
+experiments/e0_catalog.py: exit 0, 1.1 s
+experiments/e1_study.py: exit 0, 54.8 s
+experiments/e2_shapers.py: exit 0, 5.0 s
+experiments/e3_local_time_law.py: exit 0, 1.5 s
+experiments/e4_rules.py: exit 0, 130.4 s
+experiments/charts.py: exit 0, 0.8 s
+tests/test_nested.py: exit 0, 1.0 s
+experiments/verify_report.py: exit 0, 0.4 s
+
+SHA-256
+32de4ba9399566411147b34bdf67da8147f144f93eb6fa916707dc09740553cd  results/E0_parts_catalog.json
+88003bfb2bd0684c824739a3d1dc176b6ad0d2215ade9bd32e3e08575c18ca2f  results/E1_summary.json
+0ef670ff7d9113731b389888cb64f7fc1b2f2d5cc7e721d57028d7907a8a5a81  results/E1_tables.jsonl.gz
+d244a3220c1af375c3423f3f38e7c0d938603530481f3f738205073560756809  results/E1_trees.jsonl
+042c8958597fef1e66769bf468192fb287082965d96b9b21076a820896056b7f  results/E2_shapers.json
+5dc0e324ccfd08aadd55fcde1ba58d9584e4f8b438e2e91fd2dff7ee99dfac54  results/E3_local_time_law.json
+97d9bd56ff4ddf6f6619c8b4768a221dc266ea03a54a57af4c24e04c06eab072  results/E4_rules.json
+3ecdcf83b9c5a357d2bfd75bfba6b6ca3ced299996e2ed2b47d763c9ed7cdffb  charts/C1_time_bits_by_depth.png  (PNG bytes may differ across matplotlib versions)
+33807edac5494a2ce1108c195f535b4ad735153b840ceaf8ac0c8b0366351d66  charts/C2_and_terms_by_depth.png  (PNG bytes may differ across matplotlib versions)
+e9f92cc056551efefc7346c214878157088a72a1da47e928f4359edabaca1250  charts/C3_shapers.png  (PNG bytes may differ across matplotlib versions)
