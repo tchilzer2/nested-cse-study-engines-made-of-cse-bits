@@ -224,3 +224,45 @@ def index_tree(tree: Tree) -> Tree:
         return i
     walk(tree, 0)
     return tree
+
+
+# ------------------------------------------------------------------------------ the half-circle law (D-law)
+def tick_law(units: list[Part], unit_leaves=None, unit_leaf_offs=None) -> dict:
+    """The anchor tick of the real little CSE over fixed units, as a function of its own write bits w:
+
+        tau(w) = tau0 + sum_i w_i D_i  (mod L),  D_i = CRT(T_i/2 - h_i mod T_i ; 0 mod T_j, j != i),
+
+    one D per written unit, in CSE.written order; tau0 from the all-zero write. Writing unit i moves it by h_i and
+    flips its state (Lemma 2) while the anchor unit (the first carrier) and every other unit keep theirs: the tick
+    that does this is t + D_i. unit_leaves / unit_leaf_offs: leaves of each unit and their offsets inside it
+    (default: every unit is a catalog part, its own single leaf).
+    """
+    from .lab.core import merge
+    c = CSE(units)
+    Ts = [u.T for u in units]
+    D = []
+    for i in c.written:
+        a, mod = 0, 1
+        for j, T in enumerate(Ts):
+            r = (T // 2 - c.h[i]) % T if j == i else 0
+            a = merge(a, mod, r, T)
+            assert a is not None
+            mod = math.lcm(mod, T)
+        D.append(a % c.L)
+    lv = unit_leaves or [[u] for u in units]
+    lo = unit_leaf_offs or [[0] for _ in units]
+    offs = c.offsets((0,) * len(c.written))
+    leaves = [p for x in lv for p in x]
+    loffs = [o + s for o, x in zip(offs, lo) for s in x]
+    tau0 = anchor_tick(c.predict((0,) * len(c.written))["ticks"], c.L, leaves, loffs)
+    return dict(L=c.L, tau0=tau0, D=D, written=list(c.written))
+
+
+def wrap_fn(law: dict, which: list[int]) -> list[int]:
+    """Truth table over the bits in `which` (index k: bit j of k drives which[j]; other bits 0) of the wrap bit
+    [tau(w) >= L/2]: the half-circle test."""
+    L, out = law["L"], []
+    for k in range(2 ** len(which)):
+        t = law["tau0"] + sum(law["D"][i] for j, i in enumerate(which) if k >> j & 1)
+        out.append(int(t % L >= L // 2))
+    return out

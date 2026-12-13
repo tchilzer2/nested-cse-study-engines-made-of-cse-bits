@@ -105,6 +105,46 @@ def test_flat_wraps_constant():
     assert len(seen) == 1
 
 
+def random_cses(n=20, seed=5):
+    import random
+    rng = random.Random(seed)
+    cat = list(P.values())
+    return [rng.sample(cat, rng.choice([3, 4])) for _ in range(n)]
+
+
+def test_tick_law_matches_build():
+    """Anchor tick of the real (smaller-tick) little CSE = tau0 + sum w_i D_i (mod L), D_i from data sheets."""
+    from ncse.carry import anchor_tick, tick_law
+    from ncse.nested import flatten_cse
+    for units in random_cses():
+        law = tick_law(units)
+        nb = len(units) - 1
+        for w in all_bits(nb):
+            f = flatten_cse("u", units, w)
+            offs = CSE_offsets(units, w)
+            t = anchor_tick(f.ticks, f.T, units, offs)
+            assert t == (law["tau0"] + sum(x * d for x, d in zip(w, law["D"]))) % law["L"], (units, w)
+
+
+def test_wrap_fn_is_label_disagreement():
+    """wrap_fn = [anchor tick >= L/2] = the little CSE's label (smaller tick) is not its anchor tick."""
+    from ncse.carry import anchor_tick, tick_law, wrap_fn
+    from ncse.nested import flatten_cse
+    for units in random_cses(seed=6):
+        law = tick_law(units)
+        nb = len(units) - 1
+        tt = wrap_fn(law, list(range(nb)))
+        for k, w in enumerate(all_bits(nb)):
+            f = flatten_cse("u", units, w)
+            beta = int(f.ticks[0] != anchor_tick(f.ticks, f.T, units, CSE_offsets(units, w)))
+            assert tt[k] == beta
+
+
+def CSE_offsets(units, w):
+    from ncse.lab.cse import CSE
+    return CSE(units).offsets(w)
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
