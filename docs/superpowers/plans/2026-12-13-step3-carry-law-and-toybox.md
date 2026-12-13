@@ -23,7 +23,7 @@ wrap bit equals a wanted gate, then embedded so the wrap lands on a written rela
   correction goes in `ERRATA.md`.
 * Development set = Report 1's 300 trees (`results/E1_trees.jsonl`), declared as such. Scored sets = new seeds only.
 * Every number quoted in RESULTS_STEP3.md is checked by `experiments/verify_step3.py` against `results/`.
-* Name "Thomas Michael Chilzer Jr."; Claude credited as AI contributor; licences unchanged; no MDH/CQMDH content;
+* Name "Thomas Michael Chilzer Jr."; Claude credited as AI contributor; licences unchanged; nothing from other private work;
   no mention of any private bit.
 * On Windows write text with `encoding="utf-8"`.
 * Never run anything that overwrites Report 1 / Step 2 result files.

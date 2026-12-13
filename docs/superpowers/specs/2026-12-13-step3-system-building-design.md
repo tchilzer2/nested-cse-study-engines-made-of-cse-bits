@@ -8,8 +8,7 @@
 Turn the Nested CSE study into a **system-building set for effective state-engine structures**: a documented kit of
 engine pieces (parts, little CSEs, gate gadgets) with tested rules for putting them together. Step 3 first pins down
 where the AND terms of Report 1 come from, then fills a "toybox" with gadgets that put an AND (and other gates) on
-bits we choose, then asks in depth what the engine can build at all. The kit is later aimed at quantum network
-protocols; that bridge is a separate, private piece of work and is not part of this repository.
+bits we choose, then asks in depth what the engine can build at all.
 
 ## Goals
 
