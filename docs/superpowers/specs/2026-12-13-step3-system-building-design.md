@@ -29,7 +29,7 @@ protocols; that bridge is a separate, private piece of work and is not part of t
 * No claims beyond what is proved or measured; proved and measured are kept apart in every write-up.
 * No minimizing language; new vs borrowed stated plainly.
 * Pre-registration files are never edited after commit; corrections go in an errata file.
-* Nothing from the private MDH work in this repository.
+* Nothing from other private work in this repository.
 
 ## Constraints
 

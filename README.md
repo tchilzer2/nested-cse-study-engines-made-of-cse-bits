@@ -13,7 +13,8 @@ bit for every part after the first. What happens when every one of those bits is
 |---|---|---|---|---|
 | Report 1 | Initial testing: does a CSE of little CSEs work, and what changes? 300 random trees, every write pattern, against the flat CSE | none (exploratory) | [REPORT_INITIAL_TESTING.md](REPORT_INITIAL_TESTING.md) | done |
 | Step 2 | Prove bit conservation and the locality law | [PREDICTIONS_STEP2.md](PREDICTIONS_STEP2.md) (committed before any test) | [PROOFS_STEP2.md](PROOFS_STEP2.md), [RESULTS_STEP2.md](RESULTS_STEP2.md) | done (v0.2.0): proved; 8 of 8 predictions passed |
-| Step 3 | Pin down the AND: test the carry explanation, then place an AND on chosen bits | to be committed before any test | - | next |
+| Step 3 | Pin down the AND (an exact law), then a toybox of gate gadgets on chosen bits | [PREDICTIONS_STEP3.md](PREDICTIONS_STEP3.md) (pushed before any scored run) | [RESULTS_STEP3.md](RESULTS_STEP3.md), [toybox/TOYBOX.md](toybox/TOYBOX.md) | done (v0.3.0): law exact on 231,892 patterns; all 16 two-input gates built; 16 of 19 predictions passed |
+| Step 3, in depth | What the engine can build at all: a system-building set for state engines | to be committed before any test | - | next, in the direction the author sets |
 
 ## In plain words
 
@@ -37,6 +38,23 @@ two-state part, and a bigger CSE couples those. It can go as many levels deep as
 * **AND as well as XOR.** The flat CSE only ever XORs bits. The nested engine adds AND terms in 11% of trees, more
   often deeper.
 
+**Step 3: where the AND comes from, and a toybox of gates** ([results](RESULTS_STEP3.md)):
+
+* **The nested engine is an XOR engine plus carry bits.** Every AND term comes from a *wrap*: a little CSE's tick
+  passing the half-way point of its circle, like a carry in addition. An exact formula built from the write bits and
+  the wrap bits alone matched the engine in 231,892 of 231,892 write patterns on 400 new trees.
+* **The half-circle law.** Each write moves a little CSE's tick by a fixed step read off the parts' data sheets; the
+  wrap bit is 1 when the tick lands in the upper half. Two steps that only cross the half-way point together make an
+  AND.
+* **A toybox of gates.** A gate core placed under a host part computes target = w XOR f(controls), the reversible
+  (Toffoli) form. All 16 two-input gates (AND, OR, NAND, NOR, XOR, ...) and 161 three-input gates, majority among
+  them, were built and verified exhaustively, and every gadget keeps its gate inside bigger engines.
+* **Not found:** AND3, OR3 and MUX on a single little CSE. The reason is structural: each step is a fraction whose
+  denominator is the odd part of its period that no other part shares. Building them from two levels is the next
+  question.
+
+![The half-circle law on the AND gadget](charts/C4_half_circle_AND.png)
+
 ![Share of write bits that move the output tick](charts/C1_time_bits_by_depth.png)
 
 ## Reproduce
@@ -46,7 +64,10 @@ pip install -r requirements.txt
 python experiments/run_all.py
 ```
 
-This reruns every experiment, the charts and the tests, checks every number in the report against `results/`, and
+Step 2 and Step 3 have their own scripts: `python experiments/s2_tests.py` and `python experiments/run_step3.py`
+(about 8 minutes).
+
+`run_all.py` reruns every Report 1 experiment, the charts and the tests, checks every number in the report against `results/`, and
 writes `results/run_log.txt` (environment, timings, SHA-256 of every result). Python 3.10 or later.
 
 ## Files
@@ -55,6 +76,9 @@ writes `results/run_log.txt` (environment, timings, SHA-256 of every result). Py
 |---|---|
 | [`REPORT_INITIAL_TESTING.md`](REPORT_INITIAL_TESTING.md) | Report 1: definitions, methods, all results, limits, next steps |
 | [`ncse/nested.py`](ncse/nested.py) | The nested engine |
+| [`ncse/carry.py`](ncse/carry.py) | Step 3: wrap bits, the composition law, the canonical engine, the half-circle law |
+| [`ncse/gates.py`](ncse/gates.py) | Step 3: gate gadgets and their exhaustive check |
+| [`toybox/`](toybox/) | Step 3: the toybox, one data sheet per gadget ([index](toybox/TOYBOX.md)) |
 | [`ncse/lab/`](ncse/lab/) | The CSE toolkit (vendored from CQBlocks v1.0.0) |
 | [`experiments/`](experiments/) | E0 to E4, charts, report checker, `run_all.py` |
 | [`tests/`](tests/) | Tests, including a brute-force enumeration (`python tests/test_nested.py`) |

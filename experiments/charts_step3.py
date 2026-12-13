@@ -48,8 +48,10 @@ ax.set_aspect("equal")
 ax.axis("off")
 ax.set_title("AND from a wrap: the target flips only when both\nwrites push the tick past half a turn",
              loc="left", fontweight="bold")
-fig.text(0.01, 0.01, f"Gadget {g['core']} + {g['host']}; L_core = {L:,} (results/S3_toybox.json)", color=QUIET,
-         fontsize=8)
+ax.text(-1.08, 0, "0", ha="right", va="center", color=QUIET)
+ax.text(1.08, 0, "L/2", ha="left", va="center", color=QUIET)
+fig.text(0.01, 0.01, f"Gadget TOY-2-AND, core period L = {L:,}; steps D = {Da:,} and {Db:,}, start {t0:,} "
+         "(results/S3_toybox.json)", color=QUIET, fontsize=8)
 fig.tight_layout(rect=(0, 0.03, 1, 1))
 fig.savefig(CH / "C4_half_circle_AND.png", dpi=150)
 plt.close(fig)

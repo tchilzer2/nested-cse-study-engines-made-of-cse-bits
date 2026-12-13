@@ -1,0 +1,37 @@
+{
+ "summary": {
+  "trees": 400,
+  "patterns": 231892,
+  "A1_mismatch_patterns": 0,
+  "A2_mismatch_patterns": 0,
+  "A2_canonical_affine_trees": 400,
+  "A3_agree": 400,
+  "A4_checks": 10796,
+  "A4_mismatch": 0,
+  "trees_with_and": 43,
+  "degree_1": 357,
+  "A8_flat_ok": 400,
+  "degree_3": 6,
+  "degree_2": 37
+ },
+ "and_share_by_depth": {
+  "2": 0.08,
+  "3": 0.09,
+  "4": 0.12,
+  "5": 0.14
+ },
+ "and_share": 0.1075,
+ "max_degree": 3,
+ "score": {
+  "A1": true,
+  "A2": true,
+  "A3": true,
+  "A4": true,
+  "A5": true,
+  "A6": false,
+  "A7": true,
+  "A8": true
+ },
+ "passed": 7,
+ "seconds": 413
+}
