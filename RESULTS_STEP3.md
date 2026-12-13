@@ -2,7 +2,8 @@
 
 **Study:** Nested CSE study: engines made of CSE bits · **Step 3, Stages 1 and 2** · **Date:** 2026-12-13 ·
 **Idea and direction:** Thomas Michael Chilzer Jr. · **Law, code, runs and report:** Claude (Anthropic, Claude Opus
-5.5), AI contributor, directed and reviewed by the author
+5.5), AI contributor, directed and reviewed by the author · **Version:** v0.3.0 · **DOI:**
+[10.5281/zenodo.25167019](https://doi.org/10.5281/zenodo.25167019) (all versions: [10.5281/zenodo.25096176](https://doi.org/10.5281/zenodo.25096176))
 
 The predictions were committed and pushed to GitHub before any scored run: [PREDICTIONS_STEP3.md](PREDICTIONS_STEP3.md)
 (commit 9cf90cc). That file also declares everything that was looked at first (the development set, the unit tests
