@@ -1,0 +1,80 @@
+{
+ "note": "exploratory, not pre-registered",
+ "cores": 300000,
+ "cores_where_some_tau0_gives": {
+  "AND3": 0,
+  "OR3": 0,
+  "MAJ3": 102,
+  "MUX": 0
+ },
+ "steps": {
+  "cores": 20000,
+  "seed": 9,
+  "steps": 59897,
+  "denominator_not_dividing_private_part": 0,
+  "even_private_part": 0,
+  "zero_steps": 46668,
+  "top_denominators": [
+   [
+    1,
+    46668
+   ],
+   [
+    5,
+    3377
+   ],
+   [
+    3,
+    3097
+   ],
+   [
+    7,
+    3018
+   ],
+   [
+    627,
+    980
+   ],
+   [
+    15,
+    603
+   ],
+   [
+    11,
+    471
+   ],
+   [
+    209,
+    342
+   ],
+   [
+    3135,
+    200
+   ],
+   [
+    57,
+    177
+   ],
+   [
+    1881,
+    175
+   ],
+   [
+    21,
+    145
+   ],
+   [
+    9,
+    112
+   ],
+   [
+    77,
+    88
+   ],
+   [
+    45,
+    73
+   ]
+  ]
+ }
+}
