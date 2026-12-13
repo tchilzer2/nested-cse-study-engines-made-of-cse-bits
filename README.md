@@ -40,15 +40,17 @@ two-state part, and a bigger CSE couples those. It can go as many levels deep as
 
 **Step 3: where the AND comes from, and a toybox of gates** ([results](RESULTS_STEP3.md)):
 
-* **The nested engine is an XOR engine plus carry bits.** Every AND term comes from a *wrap*: a little CSE's tick
-  passing the half-way point of its circle, like a carry in addition. An exact formula built from the write bits and
-  the wrap bits alone matched the engine in 231,892 of 231,892 write patterns on 400 new trees.
+* **The nested engine is an XOR engine plus carry bits.** Every AND term comes from a *wrap*: a tick passing the
+  half-way point of its circle, like a carry in addition. Given the wrap bits (read from the engine), an exact
+  formula built from the write bits and the wrap bits alone matched the engine in 231,892 of 231,892 write patterns
+  on 400 new trees.
 * **The half-circle law.** Each write moves a little CSE's tick by a fixed step read off the parts' data sheets; the
   wrap bit is 1 when the tick lands in the upper half. Two steps that only cross the half-way point together make an
   AND.
 * **A toybox of gates.** A gate core placed under a host part computes target = w XOR f(controls), the reversible
   (Toffoli) form. All 16 two-input gates (AND, OR, NAND, NOR, XOR, ...) and 161 three-input gates, majority among
-  them, were built and verified exhaustively, and every gadget keeps its gate inside bigger engines.
+  them, were built and verified exhaustively, and every two-input gadget keeps its gate inside bigger engines
+  (tested in 20 trees each).
 * **Not found:** AND3, OR3 and MUX on a single little CSE. The reason is structural: each step is a fraction whose
   denominator is the odd part of its period that no other part shares. Building them from two levels is the next
   question.

@@ -1,0 +1,13 @@
+{
+ "note": "exploratory, not pre-registered (prompted by the final review)",
+ "summary": {
+  "trees": 400,
+  "trees_nonlinear_label_wrap": 84,
+  "trees_nonlinear_partial_wrap_k2": 46,
+  "nonlinear_label_wraps_feeding_nonlinear_flip": 39,
+  "nonlinear_partial_wraps_k2_feeding_nonlinear_flip": 11,
+  "trees_with_and": 43,
+  "trees_with_and_with_a_k2_partial_wrap_flip": 10,
+  "trees_with_and_only_via_k2_partial_wraps": 7
+ }
+}

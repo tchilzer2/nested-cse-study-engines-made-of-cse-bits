@@ -3,6 +3,7 @@ toybox/<ID>.md per selected gadget. Nothing here is computed afresh except the p
 import json
 
 from common import RESULTS, ROOT, parts
+from ncse.lab.cse import CSE
 
 TB = ROOT / "toybox"
 TB.mkdir(exist_ok=True)
@@ -32,6 +33,9 @@ for g in sorted(R["gadgets"], key=lambda g: (g["controls"], -g["degree"], g["fun
     parts_txt = "\n".join(f"* `{n}`: period {P[n].T:,}, planes " + ", ".join(f"{p}@{d}" for p, d in P[n].planes)
                           for n in g["core"] + [g["host"]])
     b10 = g.get("b10")
+    written = [g["core"][i] for i in CSE([P[n] for n in g["core"]]).written]
+    ctrl_txt = ", ".join(f"{'abc'[j]} = writes `{n}`" for j, n in enumerate(written))
+    off_txt = ", ".join(f"{'abc'[j]}: {o}" for j, o in enumerate(g["ctrl_offset"]))
     sheet = f"""# {i}: {g['function']} gadget
 
 **Gate:** {g['function']} on {g['controls']} control bit{'s' if g['controls'] > 1 else ''}, in reversible form:
@@ -42,7 +46,7 @@ write pattern; `ncse.gates.verify_gadget`).
 
 Tree spec: `[[{', '.join(repr(n) for n in g['core'])}], {g['host']!r}]` (a gate core U over the first
 {len(g['core'])} parts, coupled with the host part). Bit order: U's {g['controls']} own bits (the controls, in
-`CSE.written` order), then V's own bit w (the target).
+`CSE.written` order: {ctrl_txt}), then V's own bit w (the target). Gate names refer to these write bits.
 
 {parts_txt}
 
@@ -62,7 +66,8 @@ D = {', '.join(f'{d:,}' for d in g['D'])}. The target flips exactly when tau lan
 
 | Check | Result |
 |---|---|
-| Controls read back unchanged (identity) | {g['controls_identity']} |
+| Controls read back as written, up to a fixed offset | {g['controls_identity']} |
+| Control read-back offset (1 = the relative state reads inverted) | {off_txt} |
 | Target = w XOR f(controls), up to a constant | {g['target_ok']} |
 | Matches the data-sheet prediction | {g['matches_prediction']} |
 | No other non-linear row | {g['other_rows_affine']} |

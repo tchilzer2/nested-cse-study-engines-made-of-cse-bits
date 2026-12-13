@@ -8,6 +8,8 @@ rep = (ROOT / "RESULTS_STEP3.md").read_text(encoding="utf-8")
 R = json.loads((RESULTS / "S3_results.json").read_text(encoding="utf-8"))
 T = json.loads((RESULTS / "S3_toybox.json").read_text(encoding="utf-8"))
 X = json.loads((RESULTS / "S3_x_and3.json").read_text(encoding="utf-8"))
+XG = json.loads((RESULTS / "S3_x_gamma.json").read_text(encoding="utf-8"))["summary"]
+readme = " ".join((ROOT / "README.md").read_text(encoding="utf-8").split())
 DEV = json.loads((RESULTS / "S3_dev.json").read_text(encoding="utf-8"))
 f = lambda n: f"{n:,}"  # noqa: E731
 S, G = R["summary"], T["gadgets"]
@@ -56,7 +58,7 @@ checks = [
     ("zero share", f"{round(100 * st['zero_steps'] / st['steps'])}% of the sampled steps are 0", True),
     ("denominators", "most often " + ", ".join(map(str, top[:5])) + f", {top[5]})", True),
 ]
-if "STAGE1_SECTION" in rep or "STAGE1_SCORE" in rep:
+if "STAGE1_SECTION" in rep or "STAGE1_SCORE" in rep:  # noqa
     checks.append(("stage1 written", "Stage 1 section filled in", False))
 else:
     sc = R["score"]
@@ -71,15 +73,41 @@ else:
         ("score1", f"{R['passed']} of 8 (Stage 1)", True),
         ("dev", f"0 mismatches in {f(DEV['summary']['patterns'])}", DEV["summary"]["D1_mismatch_patterns"] == 0),
     ]
+    off = sum(any(g["ctrl_offset"]) for g in G)
+    checks += [
+        ("A5", f"depth 2: {R['and_share_by_depth']['2']:.0%}, depth 5: {R['and_share_by_depth']['5']:.0%}", sc["A5"]),
+        ("A7", f"{S['degree_3']} trees of degree 3, none higher", sc["A7"] and R["max_degree"] == 3),
+        ("seconds", f"{R['seconds']} s)", True),
+        ("wraps measured", "read from the engine's own tick choices", True),
+        ("gamma trees", f"non-linear in {XG['trees_nonlinear_partial_wrap_k2']} of the 400 trees and feeds a "
+                        f"non-linear flip {XG['nonlinear_partial_wraps_k2_feeding_nonlinear_flip']} times", True),
+        ("gamma and", f"{XG['trees_with_and_only_via_k2_partial_wraps']} of the {XG['trees_with_and']} trees with an AND",
+         XG["trees_with_and"] == S["trees_with_and"]),
+        ("consistent", "their structure is consistent with it", True),
+        ("counterexample", "1/5, 1/7 and 2/11 of a turn", True),
+        ("offsets", f"In {off} of {len(G)} gadgets", True),
+        ("pool", "parts with period at most 10^7", True),
+        ("README 1", f"in {f(S['patterns'])} of {f(S['patterns'])} write patterns", S["A1_mismatch_patterns"] == 0),
+        ("README 2", f"{R['passed'] + T['passed']} of 19 predictions passed", True),
+        ("README 3", f"{len([g for g in G if g['controls'] == 3])} three-input gates", True),
+        ("README 4", "every two-input gadget keeps its gate inside bigger engines", True),
+    ]
     for d in ("2", "3", "4", "5"):
         sh = R["and_share_by_depth"][d]
         checks.append((f"depth {d}", f"depth {d}: {sh:.0%}", True))
 flat = " ".join(rep.split())  # line breaks in the report do not matter
 bad = 0
 for name, phrase, ok in checks:
-    if not (" ".join(phrase.split()) in flat and ok):
+    where = readme if name.startswith("README") else flat
+    if not (" ".join(phrase.split()) in where and ok):
         bad += 1
-        print("FAIL", name, " ".join(phrase.split()) in flat, ok, "|", phrase)
+        print("FAIL", name, " ".join(phrase.split()) in where, ok, "|", phrase)
+# every data sheet shows the control read-back offset
+for sh in (ROOT / "toybox").glob("TOY-*.md"):
+    if "Control read-back offset" not in sh.read_text(encoding="utf-8"):
+        bad += 1
+        print("FAIL sheet offset", sh.name)
+        break
 # the toybox index lists every gadget once
 idx = json.loads((ROOT / "toybox" / "TOYBOX.json").read_text(encoding="utf-8"))
 if len(idx) != len(G) or not all(x["ok"] for x in idx):

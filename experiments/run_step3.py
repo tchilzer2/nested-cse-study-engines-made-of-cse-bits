@@ -11,10 +11,10 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STEPS = ["experiments/s3_dev.py", "experiments/s3_tests.py", "experiments/s3_toybox.py", "experiments/s3_x_and3.py",
+STEPS = ["experiments/s3_dev.py", "experiments/s3_tests.py", "experiments/s3_x_gamma.py", "experiments/s3_toybox.py", "experiments/s3_x_and3.py",
          "experiments/s3_datasheets.py", "experiments/charts_step3.py", "tests/test_carry.py", "tests/test_gates.py",
          "experiments/verify_step3.py"]
-FILES = ["S3_dev.json", "S3_results.json", "S3_trees.jsonl", "S3_toybox.json", "S3_x_and3.json"]
+FILES = ["S3_dev.json", "S3_results.json", "S3_trees.jsonl", "S3_toybox.json", "S3_x_and3.json", "S3_x_gamma.json"]
 
 log = []
 for s in STEPS:

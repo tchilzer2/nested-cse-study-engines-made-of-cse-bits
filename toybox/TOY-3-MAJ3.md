@@ -8,7 +8,7 @@ write pattern; `ncse.gates.verify_gadget`).
 
 Tree spec: `[['inner_7_97_17', 'inner5_17_19_61_97_181', 'inner6_19_29_109_113_337_379', 'inner5_17_19_97_109_1297'], 'triple_17_19_97']` (a gate core U over the first
 4 parts, coupled with the host part). Bit order: U's 3 own bits (the controls, in
-`CSE.written` order), then V's own bit w (the target).
+`CSE.written` order: a = writes `inner5_17_19_61_97_181`, b = writes `inner6_19_29_109_113_337_379`, c = writes `inner5_17_19_97_109_1297`), then V's own bit w (the target). Gate names refer to these write bits.
 
 * `inner_7_97_17`: period 96, planes 7@0, 97@0, 17@52040
 * `inner5_17_19_61_97_181`: period 1,440, planes 17@0, 19@0, 61@0, 97@0, 181@1835
@@ -41,7 +41,8 @@ D = 72,576, 64,800, 60,480. The target flips exactly when tau lands in the upper
 
 | Check | Result |
 |---|---|
-| Controls read back unchanged (identity) | True |
+| Controls read back as written, up to a fixed offset | True |
+| Control read-back offset (1 = the relative state reads inverted) | a: 0, b: 0, c: 0 |
 | Target = w XOR f(controls), up to a constant | True |
 | Matches the data-sheet prediction | True |
 | No other non-linear row | True |
