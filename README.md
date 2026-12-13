@@ -14,7 +14,7 @@ bit for every part after the first. What happens when every one of those bits is
 | Report 1 | Initial testing: does a CSE of little CSEs work, and what changes? 300 random trees, every write pattern, against the flat CSE | none (exploratory) | [REPORT_INITIAL_TESTING.md](REPORT_INITIAL_TESTING.md) | done |
 | Step 2 | Prove bit conservation and the locality law | [PREDICTIONS_STEP2.md](PREDICTIONS_STEP2.md) (committed before any test) | [PROOFS_STEP2.md](PROOFS_STEP2.md), [RESULTS_STEP2.md](RESULTS_STEP2.md) | done (v0.2.0): proved; 8 of 8 predictions passed |
 | Step 3 | Pin down the AND (an exact law), then a toybox of gate gadgets on chosen bits | [PREDICTIONS_STEP3.md](PREDICTIONS_STEP3.md) (pushed before any scored run) | [RESULTS_STEP3.md](RESULTS_STEP3.md), [toybox/TOYBOX.md](toybox/TOYBOX.md) | done (v0.3.0): law exact on 231,892 patterns; all 16 two-input gates built; 16 of 19 predictions passed |
-| Step 3, in depth | What the engine can build at all: a system-building set for state engines | to be committed before any test | - | next, in the direction the author sets |
+| Step 3, in depth | Continues in **part 2**: linked engines (little engines from different hosts) and the extra paired bit | [part 2 repository](https://github.com/tchilzer2/nested-cse-study-part-2-linked-engines) | - | part 2 started 2026-12-13; this record is full |
 
 ## In plain words
 
