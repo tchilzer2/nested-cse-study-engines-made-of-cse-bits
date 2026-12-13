@@ -70,6 +70,24 @@ def _states(tree: Tree, bits):
     return leaf_view(leaves, lo, root.ticks[0]), root
 
 
+def coords(core, host, s) -> tuple[tuple[int, ...], int]:
+    """The gadget's own coordinates from the states s of its leaves (core parts, then host), in any configuration
+    that contains it: the controls' relative states inside U and the target relation in V. Flipping the gadget's
+    carrier leaves (its free bit, or any outer bit, Theorem 2) leaves them unchanged."""
+    Lc = math.lcm(*[p.T for p in core])
+    topU = [int(v2(p.T) == v2(Lc)) for p in core]
+    aU = anchor(core, list(range(len(core))), Lc)
+    sU, sH = s[aU], s[len(core)]
+    r_ctrl = tuple(s[i] ^ (sU & topU[i]) for i in CSE(core).written)
+    Ts = [Lc, host.T]
+    LV = math.lcm(*Ts)
+    topV = [int(v2(T) == v2(LV)) for T in Ts]
+    c0V = topV.index(1)
+    kV = 1 - c0V
+    unit = [sU, sH]
+    return r_ctrl, unit[kV] ^ (unit[c0V] & topV[kV])
+
+
 def verify_gadget(tree: Tree) -> dict:
     """Exhaustive check of a gadget tree [U, host]: controls are identity, target = w XOR f(controls) up to a constant,
     with f = the half-circle prediction from U's data sheets. Also rechecks the full configuration is one to one."""
@@ -79,25 +97,12 @@ def verify_gadget(tree: Tree) -> dict:
     law = tick_law(core)
     f_pred = wrap_fn(law, list(range(nb_c)))
     Lc = math.lcm(*[p.T for p in core])
-    cU = CSE(core)
-    topU = [int(v2(p.T) == v2(Lc)) for p in core]
-    aU = anchor(core, list(range(len(core))), Lc)
-    Ts = [Lc, H.leaf.T]
-    LV = math.lcm(*Ts)
-    topV = [int(v2(T) == v2(LV)) for T in Ts]
-    c0V = topV.index(1)
-    kV = 1 - c0V
     rows, configs, leaf_rows = {}, set(), {}
     for k in range(2 ** (nb_c + 1)):
         bits = tuple(k >> i & 1 for i in range(nb_c + 1))
         s, root = _states(tree, bits)
         assert len(root.ticks) == 2
-        sU = s[aU]
-        sH = s[len(core)]
-        unit = [sU, sH]
-        r_ctrl = tuple(s[i] ^ (sU & topU[i]) for i in cU.written)
-        r_t = unit[kV] ^ (unit[c0V] & topV[kV])
-        rows[bits] = (r_ctrl, r_t)
+        rows[bits] = coords(core, H.leaf, s)
         cvec = tuple(int(v2(p.T) == v2(root.T)) for p in tree.leaves())
         configs.add(min(tuple(s), tuple(x ^ c for x, c in zip(s, cvec))))
         c0 = cvec.index(1)
@@ -114,7 +119,7 @@ def verify_gadget(tree: Tree) -> dict:
     other_rows_affine = all(_nonlinear(anf([leaf_rows[k][j] for k in range(len(rows))]), nb_c + 1) in (set(), nl_f)
                             for j in range(len(tree.leaves())))
     ok = controls_identity and target_ok and matches_pred and reversible and one_to_one and other_rows_affine
-    return dict(ok=ok, gate=gate_name(e), measured=e, predicted=f_pred, complement=e != f_pred,
+    return dict(ok=ok, gate=gate_name(e), measured=e, predicted=f_pred, complement=e != f_pred, ctrl_offset=list(ctrl_off),
                 controls_identity=controls_identity, target_ok=target_ok, matches_prediction=matches_pred,
                 reversible=reversible, configs_one_to_one=one_to_one, other_rows_affine=other_rows_affine,
                 L=root.T, L_core=Lc, tau0=law["tau0"], D=law["D"], host=H.leaf.name, core=[p.name for p in core])
