@@ -1,0 +1,6101 @@
+[
+ {
+  "id": "TOY-2-AND",
+  "function": "AND",
+  "table": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "controls": 2,
+  "degree": 2,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_97_109_1297",
+   "inner5_17_19_61_97_181"
+  ],
+  "host": "inner_7_97_17",
+  "L": 12960,
+  "L_core": 12960,
+  "tau0": 5568,
+  "D": [
+   11520,
+   7776
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 772,
+  "sheet": "TOY-2-AND.md"
+ },
+ {
+  "id": "TOY-2-A_AND_NOT_B",
+  "function": "A_AND_NOT_B",
+  "table": [
+   0,
+   1,
+   0,
+   0
+  ],
+  "controls": 2,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner5_17_19_109_433_1297",
+   "inner5_17_19_61_97_181"
+  ],
+  "host": "triple_17_19_97",
+  "L": 12960,
+  "L_core": 12960,
+  "tau0": 5777,
+  "D": [
+   5760,
+   7776
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 929,
+  "sheet": "TOY-2-A_AND_NOT_B.md"
+ },
+ {
+  "id": "TOY-2-A_OR_NOT_B",
+  "function": "A_OR_NOT_B",
+  "table": [
+   1,
+   1,
+   0,
+   1
+  ],
+  "controls": 2,
+  "degree": 2,
+  "core": [
+   "quad_17_19_97_193",
+   "inner5_17_29_97_193_337",
+   "inner6_17_19_97_109_193_433"
+  ],
+  "host": "inner6_17_29_113_193_257_337",
+  "L": 48384,
+  "L_core": 12096,
+  "tau0": 11148,
+  "D": [
+   8640,
+   4032
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 834,
+  "sheet": "TOY-2-A_OR_NOT_B.md"
+ },
+ {
+  "id": "TOY-2-NAND",
+  "function": "NAND",
+  "table": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "controls": 2,
+  "degree": 2,
+  "core": [
+   "triple_17_19_97",
+   "inner6_17_19_61_109_181_433",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "inner_7_97_17",
+  "L": 12960,
+  "L_core": 12960,
+  "tau0": 6720,
+  "D": [
+   5184,
+   4320
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 817,
+  "sheet": "TOY-2-NAND.md"
+ },
+ {
+  "id": "TOY-2-NOR",
+  "function": "NOR",
+  "table": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "controls": 2,
+  "degree": 2,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_61_97_181",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "inner_7_97_17",
+  "L": 12960,
+  "L_core": 12960,
+  "tau0": 7008,
+  "D": [
+   7776,
+   11520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 627,
+  "sheet": "TOY-2-NOR.md"
+ },
+ {
+  "id": "TOY-2-NOT_A_AND_B",
+  "function": "NOT_A_AND_B",
+  "table": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "controls": 2,
+  "degree": 2,
+  "core": [
+   "inner5_17_19_61_97_181",
+   "quad_17_19_97_193",
+   "inner6_17_19_97_109_193_433"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 60480,
+  "L_core": 8640,
+  "tau0": 17,
+  "D": [
+   3456,
+   5760
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 949,
+  "sheet": "TOY-2-NOT_A_AND_B.md"
+ },
+ {
+  "id": "TOY-2-NOT_A_OR_B",
+  "function": "NOT_A_OR_B",
+  "table": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "controls": 2,
+  "degree": 2,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_61_97_181",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "inner_7_97_17",
+  "L": 12960,
+  "L_core": 12960,
+  "tau0": 7008,
+  "D": [
+   7776,
+   5760
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 720,
+  "sheet": "TOY-2-NOT_A_OR_B.md"
+ },
+ {
+  "id": "TOY-2-OR",
+  "function": "OR",
+  "table": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "controls": 2,
+  "degree": 2,
+  "core": [
+   "inner5_17_19_97_109_1297",
+   "quad_17_19_97_193",
+   "inner6_17_19_61_109_181_433"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 25920,
+  "tau0": 10961,
+  "D": [
+   8640,
+   5184
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 471,
+  "sheet": "TOY-2-OR.md"
+ },
+ {
+  "id": "TOY-2-A",
+  "function": "A",
+  "table": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "controls": 2,
+  "degree": 1,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_97_109_1297",
+   "pair_7_19"
+  ],
+  "host": "inner_7_97_17",
+  "L": 2592,
+  "L_core": 2592,
+  "tau0": 384,
+  "D": [
+   1152,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 10304,
+  "sheet": "TOY-2-A.md"
+ },
+ {
+  "id": "TOY-2-B",
+  "function": "B",
+  "table": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "controls": 2,
+  "degree": 1,
+  "core": [
+   "pair_7_19",
+   "triple_17_19_97",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "inner_7_97_17",
+  "L": 2592,
+  "L_core": 2592,
+  "tau0": 383,
+  "D": [
+   0,
+   1152
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 10450,
+  "sheet": "TOY-2-B.md"
+ },
+ {
+  "id": "TOY-2-NOT_A",
+  "function": "NOT_A",
+  "table": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "controls": 2,
+  "degree": 1,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_61_97_181",
+   "pair_7_19"
+  ],
+  "host": "inner_7_97_17",
+  "L": 1440,
+  "L_core": 1440,
+  "tau0": 1248,
+  "D": [
+   576,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 10581,
+  "sheet": "TOY-2-NOT_A.md"
+ },
+ {
+  "id": "TOY-2-NOT_B",
+  "function": "NOT_B",
+  "table": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "controls": 2,
+  "degree": 1,
+  "core": [
+   "pair_7_19",
+   "triple_17_19_97",
+   "inner5_17_19_61_97_181"
+  ],
+  "host": "inner_7_97_17",
+  "L": 1440,
+  "L_core": 1440,
+  "tau0": 1247,
+  "D": [
+   0,
+   576
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 9630,
+  "sheet": "TOY-2-NOT_B.md"
+ },
+ {
+  "id": "TOY-2-XNOR",
+  "function": "XNOR",
+  "table": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "controls": 2,
+  "degree": 1,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_61_109_181_433"
+  ],
+  "host": "inner_7_97_17",
+  "L": 12960,
+  "L_core": 12960,
+  "tau0": 10752,
+  "D": [
+   8640,
+   5184
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1474,
+  "sheet": "TOY-2-XNOR.md"
+ },
+ {
+  "id": "TOY-2-XOR",
+  "function": "XOR",
+  "table": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 2,
+  "degree": 1,
+  "core": [
+   "quad_17_19_97_193",
+   "inner5_17_19_61_97_181",
+   "inner6_17_19_97_109_193_433"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 60480,
+  "L_core": 8640,
+  "tau0": 1356,
+  "D": [
+   3456,
+   5760
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2219,
+  "sheet": "TOY-2-XOR.md"
+ },
+ {
+  "id": "TOY-2-ONE",
+  "function": "ONE",
+  "table": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "controls": 2,
+  "degree": 0,
+  "core": [
+   "pair_7_19",
+   "triple_17_19_97",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "inner_7_97_17",
+  "L": 2592,
+  "L_core": 2592,
+  "tau0": 1823,
+  "D": [
+   0,
+   576
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 19823,
+  "sheet": "TOY-2-ONE.md"
+ },
+ {
+  "id": "TOY-2-ZERO",
+  "function": "ZERO",
+  "table": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "controls": 2,
+  "degree": 0,
+  "core": [
+   "pair_7_19",
+   "triple_17_19_97",
+   "inner_7_97_17"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 576,
+  "L_core": 288,
+  "tau0": 95,
+  "D": [
+   0,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 54350,
+  "sheet": "TOY-2-ZERO.md"
+ },
+ {
+  "id": "TOY-3-f00001011",
+  "function": "f00001011",
+  "table": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_181_433_541",
+   "quad_17_19_97_193",
+   "inner6_17_19_29_113_379_433",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 31697,
+  "D": [
+   36288,
+   155520,
+   120960
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00001011"
+ },
+ {
+  "id": "TOY-3-f00001101",
+  "function": "f00001101",
+  "table": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_181_433_541",
+   "inner6_19_29_109_113_337_379",
+   "inner5_17_19_97_109_1297",
+   "quad_17_19_97_193"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 31697,
+  "D": [
+   36288,
+   155520,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00001101"
+ },
+ {
+  "id": "TOY-3-f00010000",
+  "function": "f00010000",
+  "table": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_61_97_109_1621",
+   "7core",
+   "23shared_7",
+   "inner6_17_29_113_193_257_337"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 55883520,
+  "L_core": 55883520,
+  "tau0": 6032177,
+  "D": [
+   18627840,
+   7983360,
+   50803200
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00010000"
+ },
+ {
+  "id": "TOY-3-f00010101",
+  "function": "f00010101",
+  "table": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_109_193_433",
+   "inner6_17_19_109_181_433_541",
+   "inner5_17_19_97_109_1297",
+   "23shared_7"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 1995840,
+  "L_core": 1995840,
+  "tau0": 933281,
+  "D": [
+   1197504,
+   1330560,
+   1840320
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00010101"
+ },
+ {
+  "id": "TOY-3-f00010110",
+  "function": "f00010110",
+  "table": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_109_433_1297",
+   "7core_7",
+   "inner6_17_19_109_181_433_541"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 4416,
+  "D": [
+   30240,
+   38880,
+   18144
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 6,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00010110"
+ },
+ {
+  "id": "TOY-3-f00011010",
+  "function": "f00011010",
+  "table": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_109_181_433_541",
+   "inner6_17_19_29_113_379_433",
+   "inner_7_97_17"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 1241,
+  "D": [
+   30240,
+   18144,
+   64800
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00011010"
+ },
+ {
+  "id": "TOY-3-f00011100",
+  "function": "f00011100",
+  "table": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_29_113_193_257_337",
+   "inner6_19_29_109_337_379_1297",
+   "inner5_17_19_61_97_181",
+   "23shared_7"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 7983360,
+  "L_core": 7983360,
+  "tau0": 3324833,
+  "D": [
+   6209280,
+   4790016,
+   2903040
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 5,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00011100"
+ },
+ {
+  "id": "TOY-3-f00100011",
+  "function": "f00100011",
+  "table": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_181_433_541",
+   "inner5_17_19_109_433_1297",
+   "quad_17_19_97_193",
+   "inner6_19_29_109_113_379_433"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 31697,
+  "D": [
+   36288,
+   120960,
+   155520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00100011"
+ },
+ {
+  "id": "TOY-3-f00100101",
+  "function": "f00100101",
+  "table": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_97_109_1297",
+   "inner6_29_97_113_337_379_433",
+   "inner5_17_19_61_97_181",
+   "inner6_17_19_97_109_193_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 13553,
+  "D": [
+   60480,
+   129600,
+   72576
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00100101"
+ },
+ {
+  "id": "TOY-3-f00100110",
+  "function": "f00100110",
+  "table": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "23shared_7",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_29_113_193_257_337",
+   "inner6_19_29_109_181_379_541"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 7983360,
+  "L_core": 7983360,
+  "tau0": 534313,
+  "D": [
+   2903040,
+   5322240,
+   1596672
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00100110"
+ },
+ {
+  "id": "TOY-3-f00101001",
+  "function": "f00101001",
+  "table": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_29_113_379_433",
+   "inner_7_97_17",
+   "inner6_17_19_97_181_433_541",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 31697,
+  "D": [
+   64800,
+   36288,
+   30240
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 7,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00101001"
+ },
+ {
+  "id": "TOY-3-f00101100",
+  "function": "f00101100",
+  "table": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_61_97_181_433_541",
+   "inner6_29_97_113_337_379_433",
+   "inner5_17_19_97_109_1297",
+   "quad_17_19_97_193"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 31697,
+  "D": [
+   36288,
+   129600,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00101100"
+ },
+ {
+  "id": "TOY-3-f00101111",
+  "function": "f00101111",
+  "table": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "23shared_7",
+   "7core",
+   "inner6_17_29_113_193_257_337"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 55883520,
+  "L_core": 55883520,
+  "tau0": 1376945,
+  "D": [
+   18627840,
+   50803200,
+   35126784
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00101111"
+ },
+ {
+  "id": "TOY-3-f00110001",
+  "function": "f00110001",
+  "table": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_181_433_541",
+   "quad_17_19_97_193",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_29_113_379_433"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 31697,
+  "D": [
+   36288,
+   60480,
+   155520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00110001"
+ },
+ {
+  "id": "TOY-3-f00110100",
+  "function": "f00110100",
+  "table": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_109_181_433_541",
+   "inner6_19_29_109_113_337_433",
+   "inner5_17_19_109_433_1297",
+   "inner_7_97_17"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 5777,
+  "D": [
+   18144,
+   64800,
+   30240
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00110100"
+ },
+ {
+  "id": "TOY-3-f00111000",
+  "function": "f00111000",
+  "table": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_61_109_181_433",
+   "inner_7_97_17",
+   "inner6_29_97_113_337_379_433",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 13337,
+  "D": [
+   18144,
+   38880,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 11,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00111000"
+ },
+ {
+  "id": "TOY-3-f00111011",
+  "function": "f00111011",
+  "table": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_109_193_433",
+   "inner6_17_61_97_181_433_541",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_29_113_379_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 22625,
+  "D": [
+   36288,
+   120960,
+   155520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00111011"
+ },
+ {
+  "id": "TOY-3-f00111110",
+  "function": "f00111110",
+  "table": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "quad_17_19_97_193",
+   "inner6_19_29_109_113_379_433",
+   "inner6_17_19_61_109_181_433",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 49740,
+  "D": [
+   155520,
+   108864,
+   120960
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00111110"
+ },
+ {
+  "id": "TOY-3-f01000011",
+  "function": "f01000011",
+  "table": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_19_29_109_113_379_433",
+   "inner5_17_19_97_109_1297",
+   "quad_17_19_97_193",
+   "inner6_17_19_97_181_433_541"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 22625,
+  "D": [
+   155520,
+   60480,
+   36288
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01000011"
+ },
+ {
+  "id": "TOY-3-f01000110",
+  "function": "f01000110",
+  "table": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "triple_17_19_97",
+   "inner6_17_19_29_113_379_433",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_109_181_433_541"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 4416,
+  "D": [
+   64800,
+   30240,
+   18144
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 5,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01000110"
+ },
+ {
+  "id": "TOY-3-f01001001",
+  "function": "f01001001",
+  "table": [
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner_7_97_17",
+   "inner6_17_19_97_181_433_541",
+   "inner6_19_29_109_113_379_433",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 31697,
+  "D": [
+   36288,
+   64800,
+   30240
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 12,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01001001"
+ },
+ {
+  "id": "TOY-3-f01001010",
+  "function": "f01001010",
+  "table": [
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_97_109_193_433",
+   "inner6_19_29_109_113_337_433",
+   "inner6_17_19_61_109_181_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 49841,
+  "D": [
+   60480,
+   155520,
+   108864
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 5,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01001010"
+ },
+ {
+  "id": "TOY-3-f01010001",
+  "function": "f01010001",
+  "table": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_97_109_1297",
+   "inner6_17_61_97_181_433_541",
+   "quad_17_19_97_193",
+   "inner6_19_29_109_113_337_379"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 31697,
+  "D": [
+   60480,
+   36288,
+   155520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01010001"
+ },
+ {
+  "id": "TOY-3-f01010010",
+  "function": "f01010010",
+  "table": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "triple_17_19_97",
+   "inner6_19_29_109_113_337_379",
+   "inner6_17_19_61_109_181_433",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 4416,
+  "D": [
+   64800,
+   18144,
+   30240
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01010010"
+ },
+ {
+  "id": "TOY-3-f01011000",
+  "function": "f01011000",
+  "table": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_97_109_1297",
+   "inner6_17_61_97_181_433_541",
+   "quad_17_19_97_193",
+   "7core_7"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 31697,
+  "D": [
+   60480,
+   36288,
+   129600
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01011000"
+ },
+ {
+  "id": "TOY-3-f01011101",
+  "function": "f01011101",
+  "table": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_97_109_193_433",
+   "inner6_17_61_97_181_433_541",
+   "inner6_17_19_29_113_379_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 22625,
+  "D": [
+   120960,
+   36288,
+   155520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01011101"
+ },
+ {
+  "id": "TOY-3-f01011110",
+  "function": "f01011110",
+  "table": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_109_181_433_541",
+   "inner6_17_19_97_109_193_433",
+   "inner6_19_29_109_113_337_433",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 58697,
+  "D": [
+   108864,
+   155520,
+   120960
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01011110"
+ },
+ {
+  "id": "TOY-3-f01100001",
+  "function": "f01100001",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "triple_17_19_97",
+   "inner6_29_97_113_337_379_433",
+   "inner6_17_61_97_181_433_541",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 31488,
+  "D": [
+   38880,
+   36288,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 10,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01100001"
+ },
+ {
+  "id": "TOY-3-f01100010",
+  "function": "f01100010",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "23shared_7",
+   "inner6_17_29_113_193_257_337",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_97_181_433_541"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 7983360,
+  "L_core": 7983360,
+  "tau0": 2130985,
+  "D": [
+   2903040,
+   5322240,
+   6386688
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01100010"
+ },
+ {
+  "id": "TOY-3-f01100100",
+  "function": "f01100100",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_109_193_433",
+   "inner5_17_19_97_109_1297",
+   "inner6_29_97_113_337_379_433",
+   "inner6_17_61_97_181_433_541"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 31265,
+  "D": [
+   60480,
+   129600,
+   36288
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01100100"
+ },
+ {
+  "id": "TOY-3-f01100111",
+  "function": "f01100111",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "triple_17_19_97",
+   "inner6_19_29_109_113_337_379",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_61_109_181_433"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 4416,
+  "D": [
+   64800,
+   60480,
+   18144
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01100111"
+ },
+ {
+  "id": "TOY-3-f01101000",
+  "function": "f01101000",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_61_109_181_433",
+   "inner6_19_29_97_109_113_433"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 43296,
+  "D": [
+   30240,
+   18144,
+   38880
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 10,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01101000"
+ },
+ {
+  "id": "TOY-3-f01101011",
+  "function": "f01101011",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "quad_17_19_97_193",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_61_109_181_433",
+   "7core_7"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 49740,
+  "D": [
+   60480,
+   108864,
+   129600
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 9,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01101011"
+ },
+ {
+  "id": "TOY-3-f01101101",
+  "function": "f01101101",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "7core_7",
+   "inner5_17_19_61_97_181",
+   "inner5_17_19_109_433_1297",
+   "quad_17_19_97_193"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 31697,
+  "D": [
+   129600,
+   72576,
+   120960
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01101101"
+ },
+ {
+  "id": "TOY-3-f01101110",
+  "function": "f01101110",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "quad_17_19_97_193",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_61_109_181_433",
+   "23shared_7"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 1995840,
+  "L_core": 1995840,
+  "tau0": 23820,
+  "D": [
+   1330560,
+   1197504,
+   1840320
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01101110"
+ },
+ {
+  "id": "TOY-3-f01110011",
+  "function": "f01110011",
+  "table": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_19_29_97_109_113_433",
+   "inner5_17_19_109_433_1297",
+   "quad_17_19_97_193",
+   "inner6_17_19_97_181_433_541"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 22625,
+  "D": [
+   129600,
+   120960,
+   36288
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 9,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01110011"
+ },
+ {
+  "id": "TOY-3-f01110101",
+  "function": "f01110101",
+  "table": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "inner6_19_29_97_109_113_433",
+   "quad_17_19_97_193",
+   "inner6_17_19_97_181_433_541"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 22625,
+  "D": [
+   120960,
+   129600,
+   36288
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01110101"
+ },
+ {
+  "id": "TOY-3-f01110110",
+  "function": "f01110110",
+  "table": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_109_181_433_541",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_97_109_193_433",
+   "inner6_17_19_29_113_379_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 58697,
+  "D": [
+   108864,
+   120960,
+   155520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01110110"
+ },
+ {
+  "id": "TOY-3-f01111001",
+  "function": "f01111001",
+  "table": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_61_97_181",
+   "inner5_17_19_97_109_1297",
+   "inner6_19_29_97_109_113_433",
+   "quad_17_19_97_193"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 31697,
+  "D": [
+   72576,
+   60480,
+   129600
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01111001"
+ },
+ {
+  "id": "TOY-3-f01111010",
+  "function": "f01111010",
+  "table": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_109_181_433_541",
+   "quad_17_19_97_193",
+   "inner6_19_29_109_113_337_379",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 13337,
+  "D": [
+   108864,
+   155520,
+   120960
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01111010"
+ },
+ {
+  "id": "TOY-3-f01111100",
+  "function": "f01111100",
+  "table": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_109_193_433",
+   "inner6_19_29_109_337_379_1297",
+   "23shared_7",
+   "inner5_17_19_61_97_181"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 1995840,
+  "L_core": 1995840,
+  "tau0": 421793,
+  "D": [
+   665280,
+   907200,
+   798336
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01111100"
+ },
+ {
+  "id": "TOY-3-f10000011",
+  "function": "f10000011",
+  "table": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_19_29_61_109_181_379",
+   "inner6_17_29_113_193_257_337",
+   "inner6_19_29_109_337_379_1297",
+   "23shared_7"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 7983360,
+  "L_core": 7983360,
+  "tau0": 6518177,
+  "D": [
+   1596672,
+   2661120,
+   2903040
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 6,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10000011"
+ },
+ {
+  "id": "TOY-3-f10000101",
+  "function": "f10000101",
+  "table": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_61_97_181",
+   "inner5_17_29_97_193_337",
+   "inner6_19_29_97_109_113_1297",
+   "23shared_7"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 1995840,
+  "L_core": 1995840,
+  "tau0": 1618577,
+  "D": [
+   798336,
+   443520,
+   907200
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 8,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10000101"
+ },
+ {
+  "id": "TOY-3-f10000110",
+  "function": "f10000110",
+  "table": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_97_109_1297",
+   "inner5_17_19_61_97_181",
+   "inner6_17_19_97_109_193_433",
+   "inner6_29_97_113_337_379_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 122417,
+  "D": [
+   60480,
+   72576,
+   129600
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 5,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10000110"
+ },
+ {
+  "id": "TOY-3-f10001001",
+  "function": "f10001001",
+  "table": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_109_193_433",
+   "23shared_7",
+   "inner5_17_19_61_97_181",
+   "inner6_19_29_113_379_433_1297"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 1995840,
+  "L_core": 1995840,
+  "tau0": 1199393,
+  "D": [
+   907200,
+   798336,
+   665280
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10001001"
+ },
+ {
+  "id": "TOY-3-f10001010",
+  "function": "f10001010",
+  "table": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "7core",
+   "23shared_7",
+   "inner6_19_29_109_337_433_1297",
+   "inner6_17_29_113_193_257_337"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 55883520,
+  "L_core": 55883520,
+  "tau0": 28472417,
+  "D": [
+   35126784,
+   50803200,
+   18627840
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10001010"
+ },
+ {
+  "id": "TOY-3-f10010001",
+  "function": "f10010001",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_97_109_1297",
+   "inner6_19_29_109_113_337_379",
+   "inner5_17_19_61_97_181"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 49632,
+  "D": [
+   60480,
+   64800,
+   72576
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10010001"
+ },
+ {
+  "id": "TOY-3-f10010010",
+  "function": "f10010010",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "triple_17_19_97",
+   "inner6_19_29_109_113_337_379",
+   "inner6_17_19_97_181_433_541"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 67985,
+  "D": [
+   30240,
+   64800,
+   36288
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 14,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10010010"
+ },
+ {
+  "id": "TOY-3-f10010100",
+  "function": "f10010100",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner_7_97_17",
+   "inner6_17_19_29_113_379_433",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_97_181_433_541"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 67985,
+  "D": [
+   64800,
+   30240,
+   36288
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 11,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10010100"
+ },
+ {
+  "id": "TOY-3-f10010111",
+  "function": "f10010111",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "inner6_19_29_97_113_379_433",
+   "inner6_17_19_97_109_193_433",
+   "inner6_17_19_61_109_181_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 95201,
+  "D": [
+   120960,
+   129600,
+   108864
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 12,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10010111"
+ },
+ {
+  "id": "TOY-3-f10011000",
+  "function": "f10011000",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner_7_97_17",
+   "inner5_17_19_97_109_1297",
+   "inner6_19_29_109_113_337_433",
+   "inner6_17_19_109_181_433_541"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 49841,
+  "D": [
+   60480,
+   64800,
+   18144
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10011000"
+ },
+ {
+  "id": "TOY-3-f10011011",
+  "function": "f10011011",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "quad_17_19_97_193",
+   "inner6_17_19_109_181_433_541",
+   "inner5_17_19_97_109_1297",
+   "7core_7"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 158028,
+  "D": [
+   108864,
+   60480,
+   129600
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10011011"
+ },
+ {
+  "id": "TOY-3-f10011101",
+  "function": "f10011101",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_97_109_1297",
+   "quad_17_19_97_193",
+   "inner6_17_19_109_181_433_541",
+   "inner6_19_29_109_113_337_433"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 140561,
+  "D": [
+   60480,
+   108864,
+   155520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10011101"
+ },
+ {
+  "id": "TOY-3-f10011110",
+  "function": "f10011110",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_97_181_433_541",
+   "inner6_17_19_29_113_379_433"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 76992,
+  "D": [
+   30240,
+   36288,
+   64800
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10011110"
+ },
+ {
+  "id": "TOY-3-f10100001",
+  "function": "f10100001",
+  "table": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_109_181_433_541",
+   "inner6_19_29_109_113_379_433",
+   "inner5_17_19_109_433_1297",
+   "quad_17_19_97_193"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 141857,
+  "D": [
+   108864,
+   155520,
+   120960
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10100001"
+ },
+ {
+  "id": "TOY-3-f10100010",
+  "function": "f10100010",
+  "table": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "7core",
+   "inner6_19_29_113_379_433_1297",
+   "23shared_7",
+   "inner6_17_29_113_193_257_337"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 55883520,
+  "L_core": 55883520,
+  "tau0": 28472417,
+  "D": [
+   35126784,
+   18627840,
+   50803200
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10100010"
+ },
+ {
+  "id": "TOY-3-f10100100",
+  "function": "f10100100",
+  "table": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_109_181_433_541",
+   "inner6_17_19_29_113_379_433"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 49632,
+  "D": [
+   60480,
+   18144,
+   64800
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10100100"
+ },
+ {
+  "id": "TOY-3-f10100111",
+  "function": "f10100111",
+  "table": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_97_109_193_433",
+   "inner6_17_61_97_181_433_541",
+   "7core_7"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 122417,
+  "D": [
+   60480,
+   36288,
+   129600
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10100111"
+ },
+ {
+  "id": "TOY-3-f10101011",
+  "function": "f10101011",
+  "table": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "quad_17_19_97_193",
+   "inner6_17_19_97_109_193_433",
+   "inner5_17_29_97_193_337",
+   "inner5_17_19_61_97_181"
+  ],
+  "host": "inner6_17_29_113_193_257_337",
+  "L": 241920,
+  "L_core": 60480,
+  "tau0": 35916,
+  "D": [
+   40320,
+   8640,
+   12096
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10101011"
+ },
+ {
+  "id": "TOY-3-f10101101",
+  "function": "f10101101",
+  "table": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_29_113_379_433",
+   "inner6_17_19_61_109_181_433",
+   "inner5_17_19_109_433_1297",
+   "inner_7_97_17"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 49841,
+  "D": [
+   64800,
+   18144,
+   30240
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10101101"
+ },
+ {
+  "id": "TOY-3-f10101110",
+  "function": "f10101110",
+  "table": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "quad_17_19_97_193",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_97_181_433_541",
+   "inner6_17_19_29_113_379_433"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 122316,
+  "D": [
+   60480,
+   36288,
+   155520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10101110"
+ },
+ {
+  "id": "TOY-3-f10110101",
+  "function": "f10110101",
+  "table": [
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_29_97_113_337_379_433",
+   "inner6_17_19_97_109_193_433",
+   "inner6_17_61_97_181_433_541",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 122417,
+  "D": [
+   129600,
+   36288,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10110101"
+ },
+ {
+  "id": "TOY-3-f10110110",
+  "function": "f10110110",
+  "table": [
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_109_193_433",
+   "inner6_17_19_61_109_181_433",
+   "inner5_17_19_97_109_1297",
+   "inner6_19_29_97_109_113_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 103841,
+  "D": [
+   108864,
+   60480,
+   129600
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 6,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10110110"
+ },
+ {
+  "id": "TOY-3-f10111001",
+  "function": "f10111001",
+  "table": [
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_19_29_109_113_337_379",
+   "inner5_17_19_109_433_1297",
+   "triple_17_19_97",
+   "inner6_17_19_109_181_433_541"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 49841,
+  "D": [
+   64800,
+   30240,
+   18144
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 7,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10111001"
+ },
+ {
+  "id": "TOY-3-f10111010",
+  "function": "f10111010",
+  "table": [
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "quad_17_19_97_193",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_97_181_433_541",
+   "inner6_17_19_29_113_379_433"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 122316,
+  "D": [
+   120960,
+   36288,
+   155520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10111010"
+ },
+ {
+  "id": "TOY-3-f10111100",
+  "function": "f10111100",
+  "table": [
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_109_193_433",
+   "inner6_17_19_97_181_433_541",
+   "inner6_19_29_97_109_113_433",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 152225,
+  "D": [
+   36288,
+   129600,
+   120960
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10111100"
+ },
+ {
+  "id": "TOY-3-f10111111",
+  "function": "f10111111",
+  "table": [
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "7core",
+   "inner6_17_29_113_193_257_337",
+   "23shared_7",
+   "inner5_19_109_181_541_1621"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 55883520,
+  "L_core": 55883520,
+  "tau0": 51757217,
+  "D": [
+   7983360,
+   50803200,
+   37255680
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10111111"
+ },
+ {
+  "id": "TOY-3-f11000010",
+  "function": "f11000010",
+  "table": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_181_433_541",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_97_109_193_433",
+   "inner5_17_29_97_193_337"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 96497,
+  "D": [
+   36288,
+   120960,
+   129600
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11000010"
+ },
+ {
+  "id": "TOY-3-f11000100",
+  "function": "f11000100",
+  "table": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_61_97_181",
+   "inner6_19_29_109_113_337_379",
+   "inner6_17_29_113_193_257_337",
+   "23shared_7"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 7983360,
+  "L_core": 2661120,
+  "tau0": 2571857,
+  "D": [
+   2128896,
+   887040,
+   241920
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11000100"
+ },
+ {
+  "id": "TOY-3-f11000111",
+  "function": "f11000111",
+  "table": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner_7_97_17",
+   "inner6_17_19_61_109_181_433",
+   "inner6_19_29_97_109_113_433",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 58673,
+  "D": [
+   18144,
+   38880,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11000111"
+ },
+ {
+  "id": "TOY-3-f11001011",
+  "function": "f11001011",
+  "table": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_61_97_181",
+   "quad_17_19_97_193",
+   "inner6_19_29_97_113_379_433",
+   "23shared_7"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 665280,
+  "L_core": 665280,
+  "tau0": 334097,
+  "D": [
+   133056,
+   443520,
+   241920
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11001011"
+ },
+ {
+  "id": "TOY-3-f11001101",
+  "function": "f11001101",
+  "table": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_29_113_193_257_337",
+   "17core",
+   "7core",
+   "23core"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 15926803200,
+  "L_core": 15926803200,
+  "tau0": 13132661921,
+  "D": [
+   12741442560,
+   6825772800,
+   14326502400
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11001101"
+ },
+ {
+  "id": "TOY-3-f11001110",
+  "function": "f11001110",
+  "table": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_181_433_541",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_97_109_193_433",
+   "inner6_19_29_109_113_337_379"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 122417,
+  "D": [
+   36288,
+   60480,
+   155520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 5,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11001110"
+ },
+ {
+  "id": "TOY-3-f11010011",
+  "function": "f11010011",
+  "table": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "quad_17_19_97_193",
+   "inner6_17_19_97_181_433_541",
+   "inner6_29_97_113_337_379_433",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 122316,
+  "D": [
+   36288,
+   129600,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11010011"
+ },
+ {
+  "id": "TOY-3-f11010110",
+  "function": "f11010110",
+  "table": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_19_97_109_193_433",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_109_181_433_541",
+   "inner5_17_29_97_193_337"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 103841,
+  "D": [
+   60480,
+   108864,
+   129600
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11010110"
+ },
+ {
+  "id": "TOY-3-f11011001",
+  "function": "f11011001",
+  "table": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "inner_7_97_17",
+   "inner6_19_29_109_113_337_433",
+   "inner6_17_19_109_181_433_541"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 49841,
+  "D": [
+   30240,
+   64800,
+   18144
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11011001"
+ },
+ {
+  "id": "TOY-3-f11011010",
+  "function": "f11011010",
+  "table": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_97_109_193_433",
+   "inner6_17_19_97_181_433_541",
+   "inner6_29_97_113_337_379_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 152225,
+  "D": [
+   120960,
+   36288,
+   129600
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 7,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11011010"
+ },
+ {
+  "id": "TOY-3-f11011100",
+  "function": "f11011100",
+  "table": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_61_97_181_433_541",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_97_109_193_433",
+   "inner6_19_29_109_113_379_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 122417,
+  "D": [
+   36288,
+   120960,
+   155520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11011100"
+ },
+ {
+  "id": "TOY-3-f11100011",
+  "function": "f11100011",
+  "table": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "quad_17_19_97_193",
+   "inner6_19_29_61_109_379_541",
+   "inner6_29_97_337_379_433_1297",
+   "23shared_7"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 1995840,
+  "L_core": 1995840,
+  "tau0": 1687308,
+  "D": [
+   1596672,
+   1330560,
+   907200
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11100011"
+ },
+ {
+  "id": "TOY-3-f11100101",
+  "function": "f11100101",
+  "table": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner5_17_19_97_109_1297",
+   "inner6_17_29_113_193_257_337",
+   "inner6_17_61_97_181_433_541",
+   "23shared_7"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 7983360,
+  "L_core": 7983360,
+  "tau0": 7716977,
+  "D": [
+   5322240,
+   6386688,
+   2903040
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11100101"
+ },
+ {
+  "id": "TOY-3-f11100110",
+  "function": "f11100110",
+  "table": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "triple_17_19_97",
+   "7core_7",
+   "inner5_17_19_109_433_1297",
+   "inner5_17_19_61_97_181"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 49632,
+  "D": [
+   38880,
+   30240,
+   72576
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11100110"
+ },
+ {
+  "id": "TOY-3-f11101001",
+  "function": "f11101001",
+  "table": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner_7_97_17",
+   "inner6_19_29_97_109_113_433",
+   "inner6_17_19_109_181_433_541",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 49841,
+  "D": [
+   38880,
+   18144,
+   30240
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 7,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11101001"
+ },
+ {
+  "id": "TOY-3-f11101111",
+  "function": "f11101111",
+  "table": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "7core",
+   "inner6_17_19_61_97_109_1621",
+   "inner6_17_29_113_193_257_337",
+   "23shared_7"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 55883520,
+  "L_core": 55883520,
+  "tau0": 33129377,
+  "D": [
+   7983360,
+   18627840,
+   50803200
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11101111"
+ },
+ {
+  "id": "TOY-3-f11110010",
+  "function": "f11110010",
+  "table": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_17_61_97_181_433_541",
+   "inner6_19_29_109_113_337_379",
+   "inner6_17_19_97_109_193_433",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 122417,
+  "D": [
+   36288,
+   155520,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11110010"
+ },
+ {
+  "id": "TOY-3-f11110100",
+  "function": "f11110100",
+  "table": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 3,
+  "core": [
+   "inner6_19_29_109_113_379_433",
+   "inner6_17_61_97_181_433_541",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_97_109_193_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 122417,
+  "D": [
+   155520,
+   36288,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11110100"
+ },
+ {
+  "id": "TOY-3-MAJ3",
+  "function": "MAJ3",
+  "table": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner5_17_19_61_97_181",
+   "inner6_19_29_109_113_337_379",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 31697,
+  "D": [
+   72576,
+   64800,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 10,
+  "sheet": "TOY-3-MAJ3.md"
+ },
+ {
+  "id": "TOY-3-MINORITY3",
+  "function": "MINORITY3",
+  "table": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner5_17_19_61_97_181",
+   "quad_17_19_97_193",
+   "inner6_19_29_109_113_337_379",
+   "23shared_7"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 665280,
+  "L_core": 665280,
+  "tau0": 334097,
+  "D": [
+   133056,
+   221760,
+   241920
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 6,
+  "sheet": "TOY-3-MINORITY3.md"
+ },
+ {
+  "id": "TOY-3-f00000011",
+  "function": "f00000011",
+  "table": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "pair_7_19",
+   "inner6_17_19_109_181_433_541",
+   "triple_17_19_97",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "inner_7_97_17",
+  "L": 12960,
+  "L_core": 12960,
+  "tau0": 365,
+  "D": [
+   0,
+   5184,
+   4320
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 454,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00000011"
+ },
+ {
+  "id": "TOY-3-f00000101",
+  "function": "f00000101",
+  "table": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner5_17_19_61_97_181",
+   "triple_17_19_97",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 25920,
+  "L_core": 12960,
+  "tau0": 5777,
+  "D": [
+   7776,
+   0,
+   11520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 498,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00000101"
+ },
+ {
+  "id": "TOY-3-f00001010",
+  "function": "f00001010",
+  "table": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_17_19_61_109_181_433",
+   "pair_7_19",
+   "inner_7_97_17",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "triple_17_19_97",
+  "L": 12960,
+  "L_core": 12960,
+  "tau0": 377,
+  "D": [
+   5184,
+   0,
+   8640
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 547,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00001010"
+ },
+ {
+  "id": "TOY-3-f00001100",
+  "function": "f00001100",
+  "table": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "triple_17_19_97",
+   "inner6_17_19_61_109_181_433",
+   "inner6_19_29_109_113_337_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 60480,
+  "L_core": 30240,
+  "tau0": 13265,
+  "D": [
+   0,
+   18144,
+   4320
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 588,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00001100"
+ },
+ {
+  "id": "TOY-3-f00010001",
+  "function": "f00010001",
+  "table": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_97_181_433_541",
+   "inner_7_97_17"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 25920,
+  "L_core": 12960,
+  "tau0": 5568,
+  "D": [
+   8640,
+   10368,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 538,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00010001"
+ },
+ {
+  "id": "TOY-3-f00011000",
+  "function": "f00011000",
+  "table": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner6_17_19_29_113_379_433",
+   "inner5_17_19_61_97_181",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 31697,
+  "D": [
+   64800,
+   72576,
+   30240
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 5,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00011000"
+ },
+ {
+  "id": "TOY-3-f00011110",
+  "function": "f00011110",
+  "table": [
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_17_19_109_181_433_541",
+   "inner5_17_19_109_433_1297",
+   "inner_7_97_17",
+   "inner6_19_29_97_113_379_433"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 13337,
+  "D": [
+   18144,
+   30240,
+   38880
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 3,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00011110"
+ },
+ {
+  "id": "TOY-3-f00100010",
+  "function": "f00100010",
+  "table": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_17_19_61_109_181_433",
+   "inner_7_97_17",
+   "inner5_17_19_97_109_1297",
+   "triple_17_19_97"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 25920,
+  "L_core": 12960,
+  "tau0": 377,
+  "D": [
+   5184,
+   8640,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 570,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00100010"
+ },
+ {
+  "id": "TOY-3-f00100100",
+  "function": "f00100100",
+  "table": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner5_17_19_61_97_181",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_29_113_379_433"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 31697,
+  "D": [
+   72576,
+   30240,
+   64800
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 6,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00100100"
+ },
+ {
+  "id": "TOY-3-f00101011",
+  "function": "f00101011",
+  "table": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_17_19_61_109_181_433",
+   "inner_7_97_17",
+   "inner6_17_19_29_113_379_433",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 13337,
+  "D": [
+   18144,
+   64800,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 10,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00101011"
+ },
+ {
+  "id": "TOY-3-f00101101",
+  "function": "f00101101",
+  "table": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_19_29_109_181_379_541",
+   "quad_17_19_97_193",
+   "17core_7",
+   "23shared_7"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 1995840,
+  "L_core": 1995840,
+  "tau0": 685637,
+  "D": [
+   1596672,
+   665280,
+   907200
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 7,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00101101"
+ },
+ {
+  "id": "TOY-3-f00110000",
+  "function": "f00110000",
+  "table": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "pair_7_19",
+   "triple_17_19_97",
+   "inner5_17_19_109_433_1297",
+   "7core_7"
+  ],
+  "host": "inner_7_97_17",
+  "L": 18144,
+  "L_core": 18144,
+  "tau0": 4415,
+  "D": [
+   0,
+   12096,
+   2592
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 553,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00110000"
+ },
+ {
+  "id": "TOY-3-f00110110",
+  "function": "f00110110",
+  "table": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_17_19_61_109_181_433",
+   "triple_17_19_97",
+   "7core_7",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 13337,
+  "D": [
+   18144,
+   38880,
+   30240
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00110110"
+ },
+ {
+  "id": "TOY-3-f00111001",
+  "function": "f00111001",
+  "table": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner5_17_29_97_193_337",
+   "inner6_19_29_61_109_181_379",
+   "23shared_7",
+   "inner6_19_29_109_113_433_1297"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 1995840,
+  "L_core": 1995840,
+  "tau0": 621377,
+  "D": [
+   1596672,
+   907200,
+   665280
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00111001"
+ },
+ {
+  "id": "TOY-3-f00111111",
+  "function": "f00111111",
+  "table": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner5_17_19_97_109_1297",
+   "quad_17_19_97_193",
+   "inner6_17_19_109_181_433_541"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 25920,
+  "tau0": 10961,
+  "D": [
+   0,
+   8640,
+   5184
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 344,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00111111"
+ },
+ {
+  "id": "TOY-3-f01000010",
+  "function": "f01000010",
+  "table": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner6_17_61_97_181_433_541",
+   "inner5_17_19_97_109_1297",
+   "inner6_19_29_109_113_379_433"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 31697,
+  "D": [
+   36288,
+   60480,
+   64800
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 6,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01000010"
+ },
+ {
+  "id": "TOY-3-f01000100",
+  "function": "f01000100",
+  "table": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "inner_7_97_17",
+   "inner5_17_19_61_97_181",
+   "triple_17_19_97"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 25920,
+  "L_core": 12960,
+  "tau0": 5777,
+  "D": [
+   5760,
+   7776,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 519,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01000100"
+ },
+ {
+  "id": "TOY-3-f01001011",
+  "function": "f01001011",
+  "table": [
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "inner_7_97_17",
+   "inner5_17_19_61_97_181",
+   "7core_7"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 31697,
+  "D": [
+   30240,
+   72576,
+   38880
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 12,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01001011"
+ },
+ {
+  "id": "TOY-3-f01001101",
+  "function": "f01001101",
+  "table": [
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_19_29_109_113_337_379",
+   "inner6_17_19_109_181_433_541",
+   "triple_17_19_97",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 19601,
+  "D": [
+   64800,
+   18144,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 10,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01001101"
+ },
+ {
+  "id": "TOY-3-f01010000",
+  "function": "f01010000",
+  "table": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "quad_17_19_97_193",
+   "inner6_17_19_29_113_379_433",
+   "inner_7_97_17",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 36288,
+  "L_core": 36288,
+  "tau0": 13452,
+  "D": [
+   10368,
+   0,
+   24192
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 551,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01010000"
+ },
+ {
+  "id": "TOY-3-f01011001",
+  "function": "f01011001",
+  "table": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "triple_17_19_97",
+   "7core_7",
+   "inner5_17_19_61_97_181",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 31488,
+  "D": [
+   38880,
+   72576,
+   30240
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01011001"
+ },
+ {
+  "id": "TOY-3-f01011111",
+  "function": "f01011111",
+  "table": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner5_17_19_97_109_1297",
+   "pair_7_19",
+   "quad_17_19_97_193",
+   "inner6_17_19_109_181_433_541"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 25920,
+  "tau0": 10961,
+  "D": [
+   8640,
+   0,
+   5184
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 309,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01011111"
+ },
+ {
+  "id": "TOY-3-f01100011",
+  "function": "f01100011",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner5_17_29_97_193_337",
+   "inner5_17_19_109_433_1297",
+   "23shared_7",
+   "inner6_19_29_109_181_379_541"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 1995840,
+  "L_core": 1995840,
+  "tau0": 621377,
+  "D": [
+   665280,
+   907200,
+   1596672
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01100011"
+ },
+ {
+  "id": "TOY-3-f01100101",
+  "function": "f01100101",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_17_19_109_181_433_541",
+   "inner6_19_29_109_113_337_433",
+   "inner5_17_19_97_109_1297",
+   "quad_17_19_97_193"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 5777,
+  "D": [
+   108864,
+   155520,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01100101"
+ },
+ {
+  "id": "TOY-3-f01101010",
+  "function": "f01101010",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_17_19_97_109_193_433",
+   "23shared_7",
+   "inner6_19_29_113_379_433_1297",
+   "inner6_17_19_97_181_433_541"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 1995840,
+  "L_core": 1995840,
+  "tau0": 800225,
+  "D": [
+   907200,
+   665280,
+   399168
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01101010"
+ },
+ {
+  "id": "TOY-3-f01101100",
+  "function": "f01101100",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_61_109_181_433",
+   "inner6_19_29_109_113_337_379",
+   "quad_17_19_97_193"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 1241,
+  "D": [
+   120960,
+   108864,
+   155520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 6,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01101100"
+ },
+ {
+  "id": "TOY-3-f01110001",
+  "function": "f01110001",
+  "table": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "23shared_7",
+   "inner6_19_29_109_337_379_1297",
+   "inner6_17_61_97_181_433_541",
+   "inner6_17_29_113_193_257_337"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 7983360,
+  "L_core": 7983360,
+  "tau0": 2108809,
+  "D": [
+   2903040,
+   2661120,
+   6386688
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01110001"
+ },
+ {
+  "id": "TOY-3-f01110111",
+  "function": "f01110111",
+  "table": [
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner5_17_19_97_109_1297",
+   "quad_17_19_97_193",
+   "inner6_17_19_97_181_433_541",
+   "triple_17_19_97"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 25920,
+  "tau0": 5777,
+  "D": [
+   8640,
+   10368,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 343,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01110111"
+ },
+ {
+  "id": "TOY-3-f01111000",
+  "function": "f01111000",
+  "table": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_17_19_97_109_193_433",
+   "inner6_19_29_109_337_379_1297",
+   "inner6_17_61_97_181_433_541",
+   "23shared_7"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 1995840,
+  "L_core": 1995840,
+  "tau0": 929825,
+  "D": [
+   665280,
+   399168,
+   907200
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01111000"
+ },
+ {
+  "id": "TOY-3-f01111110",
+  "function": "f01111110",
+  "table": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_17_19_97_109_193_433",
+   "7core_7",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_109_181_433_541"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 43361,
+  "D": [
+   129600,
+   120960,
+   108864
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 16,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01111110"
+ },
+ {
+  "id": "TOY-3-f10000001",
+  "function": "f10000001",
+  "table": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "23shared_7",
+   "inner6_17_29_113_193_257_337",
+   "inner6_19_29_109_337_433_1297",
+   "inner6_17_19_61_109_181_433"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 7983360,
+  "L_core": 7983360,
+  "tau0": 5501737,
+  "D": [
+   2903040,
+   2661120,
+   3193344
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10000001"
+ },
+ {
+  "id": "TOY-3-f10000111",
+  "function": "f10000111",
+  "table": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_29_113_379_433",
+   "inner6_17_61_97_181_433_541"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 67985,
+  "D": [
+   60480,
+   64800,
+   36288
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 10,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10000111"
+ },
+ {
+  "id": "TOY-3-f10001000",
+  "function": "f10001000",
+  "table": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_17_19_97_181_433_541",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_97_109_193_433",
+   "triple_17_19_97"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 25920,
+  "L_core": 25920,
+  "tau0": 18737,
+  "D": [
+   10368,
+   8640,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 492,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10001000"
+ },
+ {
+  "id": "TOY-3-f10001110",
+  "function": "f10001110",
+  "table": [
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "quad_17_19_97_193",
+   "inner5_17_19_109_433_1297",
+   "inner6_19_29_97_113_379_433",
+   "inner6_17_61_97_181_433_541"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 122316,
+  "D": [
+   120960,
+   129600,
+   36288
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10001110"
+ },
+ {
+  "id": "TOY-3-f10010011",
+  "function": "f10010011",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "inner_7_97_17",
+   "7core_7",
+   "inner6_17_61_97_181_433_541"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 67985,
+  "D": [
+   30240,
+   38880,
+   36288
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 5,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10010011"
+ },
+ {
+  "id": "TOY-3-f10010101",
+  "function": "f10010101",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner6_19_29_97_109_113_433",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_97_181_433_541"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 67985,
+  "D": [
+   38880,
+   30240,
+   36288
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 2,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10010101"
+ },
+ {
+  "id": "TOY-3-f10011010",
+  "function": "f10011010",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_17_19_61_109_181_433",
+   "inner6_17_19_29_113_379_433",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_97_109_193_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 96497,
+  "D": [
+   108864,
+   155520,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10011010"
+ },
+ {
+  "id": "TOY-3-f10011100",
+  "function": "f10011100",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_19_29_109_113_379_433",
+   "inner6_17_19_61_109_181_433",
+   "inner5_17_19_97_109_1297",
+   "quad_17_19_97_193"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 95201,
+  "D": [
+   155520,
+   108864,
+   60480
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 8,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10011100"
+ },
+ {
+  "id": "TOY-3-f10100000",
+  "function": "f10100000",
+  "table": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "quad_17_19_97_193",
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_97_109_193_433",
+   "inner6_17_19_109_181_433_541"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 25920,
+  "tau0": 23820,
+  "D": [
+   8640,
+   0,
+   5184
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 412,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10100000"
+ },
+ {
+  "id": "TOY-3-f10100110",
+  "function": "f10100110",
+  "table": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_17_19_97_109_193_433",
+   "23shared_7",
+   "inner6_19_29_113_379_433_1297",
+   "inner6_19_29_61_109_181_379"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 1995840,
+  "L_core": 1995840,
+  "tau0": 1199393,
+  "D": [
+   907200,
+   665280,
+   1596672
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10100110"
+ },
+ {
+  "id": "TOY-3-f10101111",
+  "function": "f10101111",
+  "table": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_109_433_1297",
+   "inner_7_97_17",
+   "inner5_17_19_61_97_181"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 25920,
+  "L_core": 12960,
+  "tau0": 12192,
+  "D": [
+   5760,
+   0,
+   7776
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 446,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10101111"
+ },
+ {
+  "id": "TOY-3-f10110010",
+  "function": "f10110010",
+  "table": [
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_61_97_181",
+   "inner5_17_19_109_433_1297",
+   "inner6_19_29_109_113_337_433"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 58848,
+  "D": [
+   72576,
+   30240,
+   64800
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 5,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10110010"
+ },
+ {
+  "id": "TOY-3-f10110100",
+  "function": "f10110100",
+  "table": [
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_61_97_181",
+   "inner5_17_19_109_433_1297",
+   "7core_7"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 58848,
+  "D": [
+   72576,
+   30240,
+   38880
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 13,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10110100"
+ },
+ {
+  "id": "TOY-3-f10111011",
+  "function": "f10111011",
+  "table": [
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "quad_17_19_97_193",
+   "inner5_17_19_97_109_1297",
+   "inner5_17_19_61_97_181",
+   "inner_7_97_17"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 25920,
+  "tau0": 18636,
+  "D": [
+   11520,
+   20736,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 448,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10111011"
+ },
+ {
+  "id": "TOY-3-f11000000",
+  "function": "f11000000",
+  "table": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "quad_17_19_97_193",
+   "pair_7_19",
+   "inner6_17_61_97_181_433_541",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 25920,
+  "tau0": 18636,
+  "D": [
+   0,
+   10368,
+   8640
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 421,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11000000"
+ },
+ {
+  "id": "TOY-3-f11000110",
+  "function": "f11000110",
+  "table": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner5_17_19_97_109_1297",
+   "inner6_17_19_109_181_433_541",
+   "inner6_17_19_29_113_379_433",
+   "quad_17_19_97_193"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 95201,
+  "D": [
+   60480,
+   108864,
+   155520
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 7,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11000110"
+ },
+ {
+  "id": "TOY-3-f11001001",
+  "function": "f11001001",
+  "table": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner6_17_19_109_181_433_541",
+   "7core_7",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 58673,
+  "D": [
+   18144,
+   38880,
+   30240
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 4,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11001001"
+ },
+ {
+  "id": "TOY-3-f11001111",
+  "function": "f11001111",
+  "table": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner6_17_19_97_109_193_433",
+   "inner5_17_19_61_97_181",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 25920,
+  "L_core": 25920,
+  "tau0": 15665,
+  "D": [
+   0,
+   20736,
+   8640
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 513,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11001111"
+ },
+ {
+  "id": "TOY-3-f11010010",
+  "function": "f11010010",
+  "table": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner5_17_19_97_109_1297",
+   "7core_7",
+   "inner6_17_19_61_109_181_433",
+   "inner6_17_19_97_109_193_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 181440,
+  "L_core": 181440,
+  "tau0": 95201,
+  "D": [
+   60480,
+   129600,
+   108864
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 6,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11010010"
+ },
+ {
+  "id": "TOY-3-f11010100",
+  "function": "f11010100",
+  "table": [
+   1,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner6_17_19_61_109_181_433",
+   "inner5_17_19_97_109_1297",
+   "inner6_19_29_109_113_379_433"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 58673,
+  "D": [
+   18144,
+   60480,
+   64800
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 8,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11010100"
+ },
+ {
+  "id": "TOY-3-f11011011",
+  "function": "f11011011",
+  "table": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_19_29_61_109_379_1621",
+   "inner6_17_29_113_193_257_337",
+   "7core",
+   "23shared_7"
+  ],
+  "host": "inner6_17_19_109_193_257_1297",
+  "L": 55883520,
+  "L_core": 55883520,
+  "tau0": 48300407,
+  "D": [
+   37255680,
+   7983360,
+   50803200
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11011011"
+ },
+ {
+  "id": "TOY-3-f11011101",
+  "function": "f11011101",
+  "table": [
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "triple_17_19_97",
+   "7core_7",
+   "inner5_17_19_109_433_1297",
+   "pair_7_19"
+  ],
+  "host": "inner_7_97_17",
+  "L": 18144,
+  "L_core": 18144,
+  "tau0": 13344,
+  "D": [
+   2592,
+   12096,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 529,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11011101"
+ },
+ {
+  "id": "TOY-3-f11100001",
+  "function": "f11100001",
+  "table": [
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner6_17_19_61_109_181_433",
+   "inner5_17_19_109_433_1297",
+   "inner6_19_29_97_113_379_433"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 58673,
+  "D": [
+   18144,
+   30240,
+   38880
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11100001"
+ },
+ {
+  "id": "TOY-3-f11101110",
+  "function": "f11101110",
+  "table": [
+   1,
+   1,
+   1,
+   0,
+   1,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "triple_17_19_97",
+   "inner6_17_19_61_109_181_433",
+   "inner5_17_19_109_433_1297",
+   "pair_7_19"
+  ],
+  "host": "inner_7_97_17",
+  "L": 12960,
+  "L_core": 12960,
+  "tau0": 6720,
+  "D": [
+   5184,
+   4320,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 527,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11101110"
+ },
+ {
+  "id": "TOY-3-f11110011",
+  "function": "f11110011",
+  "table": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "quad_17_19_97_193",
+   "inner5_17_29_97_193_337",
+   "inner6_17_19_97_109_193_433"
+  ],
+  "host": "inner6_17_29_113_193_257_337",
+  "L": 48384,
+  "L_core": 12096,
+  "tau0": 11057,
+  "D": [
+   0,
+   8640,
+   4032
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 468,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11110011"
+ },
+ {
+  "id": "TOY-3-f11110101",
+  "function": "f11110101",
+  "table": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner_7_97_17",
+   "inner5_17_19_97_109_1297",
+   "triple_17_19_97",
+   "inner6_17_19_109_181_433_541"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 25920,
+  "L_core": 12960,
+  "tau0": 10961,
+  "D": [
+   8640,
+   0,
+   5184
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 382,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11110101"
+ },
+ {
+  "id": "TOY-3-f11111010",
+  "function": "f11111010",
+  "table": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "inner6_17_19_109_181_433_541",
+   "quad_17_19_97_193",
+   "pair_7_19",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 181440,
+  "L_core": 25920,
+  "tau0": 13337,
+  "D": [
+   5184,
+   0,
+   8640
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 551,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11111010"
+ },
+ {
+  "id": "TOY-3-f11111100",
+  "function": "f11111100",
+  "table": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 2,
+  "core": [
+   "pair_7_19",
+   "triple_17_19_97",
+   "inner6_17_19_109_181_433_541",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "inner_7_97_17",
+  "L": 12960,
+  "L_core": 12960,
+  "tau0": 6719,
+  "D": [
+   0,
+   5184,
+   4320
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 509,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11111100"
+ },
+ {
+  "id": "TOY-3-PARITY3",
+  "function": "PARITY3",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "inner_7_97_17",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_19_97_181_433_541",
+   "inner6_19_29_97_113_379_433"
+  ],
+  "host": "triple_17_19_97",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 31697,
+  "D": [
+   30240,
+   36288,
+   38880
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 8,
+  "sheet": "TOY-3-PARITY3.md"
+ },
+ {
+  "id": "TOY-3-f00001111",
+  "function": "f00001111",
+  "table": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "triple_17_19_97",
+   "inner_7_97_17",
+   "quad_17_19_97_193",
+   "inner5_17_19_61_97_181"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 20160,
+  "L_core": 2880,
+  "tau0": 1248,
+  "D": [
+   0,
+   0,
+   576
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 15402,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00001111"
+ },
+ {
+  "id": "TOY-3-f00110011",
+  "function": "f00110011",
+  "table": [
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "pair_7_19",
+   "inner6_17_19_61_109_181_433",
+   "inner_7_97_17",
+   "triple_17_19_97"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 8640,
+  "L_core": 4320,
+  "tau0": 365,
+  "D": [
+   0,
+   3168,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 15169,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00110011"
+ },
+ {
+  "id": "TOY-3-f00111100",
+  "function": "f00111100",
+  "table": [
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "quad_17_19_97_193",
+   "triple_17_19_97",
+   "inner6_17_19_97_109_193_433",
+   "inner5_17_19_61_97_181"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 60480,
+  "L_core": 8640,
+  "tau0": 1356,
+  "D": [
+   0,
+   5760,
+   3456
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1200,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00111100"
+ },
+ {
+  "id": "TOY-3-f01010101",
+  "function": "f01010101",
+  "table": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "triple_17_19_97",
+   "inner6_17_19_97_181_433_541",
+   "pair_7_19",
+   "inner_7_97_17"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 8640,
+  "L_core": 4320,
+  "tau0": 1248,
+  "D": [
+   2016,
+   0,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 15052,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01010101"
+ },
+ {
+  "id": "TOY-3-f01011010",
+  "function": "f01011010",
+  "table": [
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "triple_17_19_97",
+   "inner6_19_29_109_113_337_433",
+   "inner_7_97_17",
+   "inner5_17_19_109_433_1297"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 36288,
+  "L_core": 18144,
+  "tau0": 4416,
+  "D": [
+   10368,
+   0,
+   12096
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1337,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01011010"
+ },
+ {
+  "id": "TOY-3-f01100110",
+  "function": "f01100110",
+  "table": [
+   0,
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "triple_17_19_97",
+   "inner6_19_29_109_113_337_433",
+   "inner5_17_19_109_433_1297",
+   "inner_7_97_17"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 36288,
+  "L_core": 18144,
+  "tau0": 4416,
+  "D": [
+   10368,
+   12096,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 1325,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f01100110"
+ },
+ {
+  "id": "TOY-3-f10010110",
+  "function": "f10010110",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "triple_17_19_97",
+   "inner5_17_19_109_433_1297",
+   "inner6_17_61_97_181_433_541",
+   "inner6_29_97_113_337_379_433"
+  ],
+  "host": "inner_7_97_17",
+  "L": 90720,
+  "L_core": 90720,
+  "tau0": 76992,
+  "D": [
+   30240,
+   36288,
+   38880
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 7,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10010110"
+ },
+ {
+  "id": "TOY-3-f10011001",
+  "function": "f10011001",
+  "table": [
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "inner6_19_29_109_113_379_433",
+   "inner_7_97_17",
+   "triple_17_19_97"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 36288,
+  "L_core": 18144,
+  "tau0": 13553,
+  "D": [
+   12096,
+   10368,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 860,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10011001"
+ },
+ {
+  "id": "TOY-3-f10100101",
+  "function": "f10100101",
+  "table": [
+   1,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "inner5_17_19_109_433_1297",
+   "pair_7_19",
+   "inner_7_97_17",
+   "inner6_17_19_109_181_433_541"
+  ],
+  "host": "triple_17_19_97",
+  "L": 12960,
+  "L_core": 12960,
+  "tau0": 10961,
+  "D": [
+   4320,
+   0,
+   5184
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 888,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10100101"
+ },
+ {
+  "id": "TOY-3-f10101010",
+  "function": "f10101010",
+  "table": [
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "inner6_17_19_61_109_181_433",
+   "inner5_17_19_61_97_181",
+   "pair_7_19",
+   "inner_7_97_17"
+  ],
+  "host": "triple_17_19_97",
+  "L": 4320,
+  "L_core": 4320,
+  "tau0": 2537,
+  "D": [
+   2880,
+   0,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 14293,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f10101010"
+ },
+ {
+  "id": "TOY-3-f11000011",
+  "function": "f11000011",
+  "table": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "inner_7_97_17",
+   "triple_17_19_97",
+   "inner6_19_29_109_113_379_433",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 36288,
+  "L_core": 18144,
+  "tau0": 13553,
+  "D": [
+   0,
+   10368,
+   6048
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 825,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11000011"
+ },
+ {
+  "id": "TOY-3-f11001100",
+  "function": "f11001100",
+  "table": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "inner_7_97_17",
+   "pair_7_19",
+   "inner5_17_19_61_97_181",
+   "triple_17_19_97"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 2880,
+  "L_core": 1440,
+  "tau0": 1265,
+  "D": [
+   0,
+   576,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 13282,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11001100"
+ },
+ {
+  "id": "TOY-3-f11110000",
+  "function": "f11110000",
+  "table": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 1,
+  "core": [
+   "triple_17_19_97",
+   "pair_7_19",
+   "inner_7_97_17",
+   "inner6_17_19_61_109_181_433"
+  ],
+  "host": "quad_17_19_97_193",
+  "L": 8640,
+  "L_core": 4320,
+  "tau0": 2400,
+  "D": [
+   0,
+   0,
+   3168
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 12779,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11110000"
+ },
+ {
+  "id": "TOY-3-f00000000",
+  "function": "f00000000",
+  "table": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "controls": 3,
+  "degree": 0,
+  "core": [
+   "quad_17_19_97_193",
+   "inner_7_97_17",
+   "pair_7_19",
+   "triple_17_19_97"
+  ],
+  "host": "inner5_17_29_97_193_337",
+  "L": 4032,
+  "L_core": 576,
+  "tau0": 204,
+  "D": [
+   0,
+   0,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 132540,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f00000000"
+ },
+ {
+  "id": "TOY-3-f11111111",
+  "function": "f11111111",
+  "table": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "controls": 3,
+  "degree": 0,
+  "core": [
+   "inner_7_97_17",
+   "pair_7_19",
+   "inner5_17_19_109_433_1297",
+   "inner5_17_19_97_109_1297"
+  ],
+  "host": "triple_17_19_97",
+  "L": 2592,
+  "L_core": 2592,
+  "tau0": 1841,
+  "D": [
+   0,
+   0,
+   0
+  ],
+  "ok": true,
+  "complement": false,
+  "cores_with_this_function": 62999,
+  "sheet": "TOYBOX_3_CONTROLS_ALL.md#toy-3-f11111111"
+ }
+]
