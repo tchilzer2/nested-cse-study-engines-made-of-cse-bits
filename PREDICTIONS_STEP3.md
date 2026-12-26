@@ -85,7 +85,7 @@ order). Selected gadgets are built and checked exhaustively.
 | B7 | Three-input gates in S2b: AND3, OR3, MAJ3 (majority) each exist | each ≥ 1 |
 | B8 | A degree-3 three-input wrap function exists in S2b | ≥ 1 |
 | B9 | MUX (a ? c : b) exists in S2b (a guess) | ≥ 1 |
-| B10 | Composition: every selected 2-control gadget, used as a child inside 20 random bigger trees (depth 2 or 3, other children catalog parts or random little CSEs, seed 41), keeps its gate in its own coordinates for every write pattern (Theorem 2, locality) | 100% |
+| B10 | Composition: every selected 2-control gadget, used as a child inside 20 random bigger trees (depth 2 or 3, other children catalog parts or random little CSEs, seed 41), keeps its gate in its own coordinates for every write pattern (the Locality Theorem) | 100% |
 | B11 | Every flattened gadget is a valid two-state part at every pattern | 100% |
 
 A prediction that fails is reported as failed, with what was found. This file is not edited after it is committed;
