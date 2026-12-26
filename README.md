@@ -7,6 +7,12 @@ bit for every part after the first. What happens when every one of those bits is
 · **Code** [github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits](https://github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits)
 · **Cite** [CITATION.cff](CITATION.cff) · **Who did what** [CONTRIBUTIONS.md](CONTRIBUTIONS.md)
 
+**v0.3.1 (2026-12-26):** the results proved in Step 2 are called by name in every file: the Two-State Theorem,
+the Locality Theorem, the Bit Conservation Theorem, the Pairwise Rule, the Write Lemma and the Decomposition
+Lemma, with the generalized CRT under its own name, Ore's theorem. Only names changed, in every file including the
+pre-registered predictions; the predictions exactly as first committed are at commits 9176c99 (Step 2) and
+9cf90cc (Step 3). The edited files now use LF line endings.
+
 ### Start here
 
 | Step | What it is | Predictions (written first) | Results | Status |

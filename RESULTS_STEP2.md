@@ -8,14 +8,14 @@ script existed (PREDICTIONS_STEP2.md, commit 9176c99). The full proofs are in PR
 
 ## What is now proved
 
-* **Theorem 1.** Any configuration of two-state parts has 0 or 2 joint ticks, half a period apart. Exactly
+* **The Two-State Theorem.** Any configuration of two-state parts has 0 or 2 joint ticks, half a period apart. Exactly
   2^(n−1) · L offset vectors are two-state, and up to translation the two-state configurations match the state pairs
   {s, s ⊕ c} one to one: 2^(n−1) of them.
-* **Lemma 2.** In any CSE, a write flips exactly the written part's state relative to the first carrier (the identity
+* **The Write Lemma.** In any CSE, a write flips exactly the written part's state relative to the first carrier (the identity
   write matrix Phase 5 measured).
-* **Lemma 3.** Inside a nested build, the parts of a little CSE U always read S_U or S_U ⊕ c_U.
-* **Theorem 2 (locality).** The configuration inside a little CSE depends only on its own subtree's bits.
-* **Theorem 3 (bit conservation).** n parts give n − 1 bits under any nesting, and the write patterns reach every one
+* **The Decomposition Lemma.** Inside a nested build, the parts of a little CSE U always read S_U or S_U ⊕ c_U.
+* **The Locality Theorem.** The configuration inside a little CSE depends only on its own subtree's bits.
+* **The Bit Conservation Theorem.** n parts give n − 1 bits under any nesting, and the write patterns reach every one
   of the 2^(n−1) two-state configurations exactly once, the same set as the flat CSE.
 
 The proofs hold for any depth, any number of children, repeated parts and either labelling rule.
@@ -24,12 +24,12 @@ The proofs hold for any depth, any number of children, repeated parts and either
 
 | # | Test | Predicted | Result | Pass |
 |---|---|---|---|---|
-| B1 | Lemma 1 on 20,000 random offset vectors over 2 to 6 parts (10,000 uniform, 10,000 one offset away from a two-state configuration): the pairwise rule against the exact joint ticks by the generalized CRT | agree in 100%; 0 or 2 joint ticks always | agree in 20,000 of 20,000; 0 or 2 joint ticks in 20,000 of 20,000 (6,750 two-state) | yes |
-| B2 | Theorem 1 by full enumeration of every offset vector of 6 part sets, joint ticks counted by brute force over every t | exactly 2^(n−1) · L two-state, all others 0 | exact in 6 of 6 (table below) | yes |
-| B3 | Lemma 2 in every little CSE of the new sample, from the all-zero and a random base write, with zero and random inner bits, checked with the engine's own coupling (Construct, direct mode) | each write flips exactly the written child's relative state: 100% | 12,820 of 12,820 writes two-state and flipping exactly one relative state | yes |
-| B4 | Lemma 3 at every build and every little CSE of the new sample, both labelling rules | 100% | 0 mismatches in 1,347,576 checks per rule | yes |
-| B5 | Theorem 2 on the new sample, both rules | 100% of trees | 400 of 400 trees under each rule | yes |
-| B6 | Theorem 3 on the new sample, both rules | 100% of trees | 400 of 400 trees under each rule | yes |
+| B1 | The Pairwise Rule on 20,000 random offset vectors over 2 to 6 parts (10,000 uniform, 10,000 one offset away from a two-state configuration): the pairwise rule against the exact joint ticks by the generalized CRT | agree in 100%; 0 or 2 joint ticks always | agree in 20,000 of 20,000; 0 or 2 joint ticks in 20,000 of 20,000 (6,750 two-state) | yes |
+| B2 | The Two-State Theorem by full enumeration of every offset vector of 6 part sets, joint ticks counted by brute force over every t | exactly 2^(n−1) · L two-state, all others 0 | exact in 6 of 6 (table below) | yes |
+| B3 | The Write Lemma in every little CSE of the new sample, from the all-zero and a random base write, with zero and random inner bits, checked with the engine's own coupling (Construct, direct mode) | each write flips exactly the written child's relative state: 100% | 12,820 of 12,820 writes two-state and flipping exactly one relative state | yes |
+| B4 | The Decomposition Lemma at every build and every little CSE of the new sample, both labelling rules | 100% | 0 mismatches in 1,347,576 checks per rule | yes |
+| B5 | The Locality Theorem on the new sample, both rules | 100% of trees | 400 of 400 trees under each rule | yes |
+| B6 | The Bit Conservation Theorem on the new sample, both rules | 100% of trees | 400 of 400 trees under each rule | yes |
 | B7 | Corollary (one free bit) on the new sample | 100% of trees | 400 of 400 trees under each rule | yes |
 | B8 | B3 to B7 on trees with repeated parts | 100% | 99 of 99 trees with a repeated part pass every test, under both rules | yes |
 
@@ -67,7 +67,7 @@ B1 and B3 use random draws from `random.Random(20261210)` and per-tree seeds; ev
 
 Report 1 found five laws in 300 trees. Two of them, bit conservation and locality, together with the free bit, are now
 theorems. The fourth, the local time law, is the Phase 5 law for silent bits applied inside each little CSE, so it
-holds by the same argument. The fifth observation, the AND terms, is now located: the proof of Theorem 3 shows the
+holds by the same argument. The fifth observation, the AND terms, is now located: the proof of the Bit Conservation Theorem shows the
 only places where a product of bits can enter, namely each little CSE's choice of state-0 tick and its parent's
 coupling offsets. Step 3 tests that with predictions written first.
 

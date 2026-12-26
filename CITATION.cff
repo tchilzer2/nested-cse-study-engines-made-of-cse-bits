@@ -1,8 +1,8 @@
 ﻿cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Nested CSE study: engines made of CSE bits (Report 1, Step 2 proofs, Step 3: the carry law and a toybox of gates)"
-version: "v0.3.0"
-date-released: 2026-12-13
+version: "v0.3.1"
+date-released: 2026-12-26
 doi: 10.5281/zenodo.25096176
 url: "https://github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits"
 repository-code: "https://github.com/tchilzer2/nested-cse-study-engines-made-of-cse-bits"

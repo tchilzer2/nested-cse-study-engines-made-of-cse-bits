@@ -43,7 +43,7 @@ construct's tick (`ncse/carry.py`).
 
 * **Composition law.** The configuration (every leaf's state, up to the root's free bit) is a pure GF(2) function of
   the tree shape, the write bits and the wrap bits. Inside every little CSE: start from each child's vector; a written
-  child with bit 1 has its carrier leaves flipped (Lemma 2); at unit k, if v2(L_k) ≤ v2(L_<k), unit k's carrier leaves
+  child with bit 1 has its carrier leaves flipped (the Write Lemma); at unit k, if v2(L_k) ≤ v2(L_<k), unit k's carrier leaves
   flip by β_k ⊕ γ_k·[equal powers], otherwise the partial construct's carrier leaves flip by γ_k; then the node is
   normalised so its anchor leaf reads 0. No ticks and no CRT are used in this step.
 * **Canonical engine.** With every wrap bit 0 this map is affine (pure XOR). A second engine with its own build loop
@@ -52,11 +52,11 @@ construct's tick (`ncse/carry.py`).
   D_i = CRT(T_i/2 − h_i mod T_i; 0 mod T_j, j ≠ i) from data sheets only, and its label wrap is [τ(w) ≥ L/2].
 
 **Why it holds (sketch).** Aligning two units by their anchors puts both anchor leaves in state 0 at the joint tick
-(Lemma 0), so the anchored configuration is the children's vectors side by side, and writes flip carrier sets
-(Lemma 2): XOR only. Using the smaller tick instead moves a unit by half its period (β) or lines it up against the
-other joint tick of the partial construct (γ). Lemma 1(a) says when half a period is half the gcd, the case in which
+(Ore's theorem), so the anchored configuration is the children's vectors side by side, and writes flip carrier sets
+(the Write Lemma): XOR only. Using the smaller tick instead moves a unit by half its period (β) or lines it up against the
+other joint tick of the partial construct (γ). The Pairwise Rule, part (a) says when half a period is half the gcd, the case in which
 the relation between the two sides flips; otherwise the move is absorbed by the free bit. For the half-circle law:
-writing unit i keeps the anchor unit and every other unit in their states and flips unit i (Lemma 2), and the tick
+writing unit i keeps the anchor unit and every other unit in their states and flips unit i (the Write Lemma), and the tick
 that does that is t + D_i.
 
 **Development.** The law was worked out on Report 1's 300 trees: 0 mismatches in 101,296 write patterns, no
@@ -103,7 +103,7 @@ a step law for the remaining wraps is open.
 controls. V's own bit w writes the relation between U and the host: the target. When the host's period carries at
 least U's power of 2, U's label wrap flips that same relation (Stage 1's composition law), so the target becomes
 w XOR f(controls), with f = U's half-circle function. When the host has a smaller power of 2, the wrap is absorbed by
-the free bit and there is no gate. The gadget's coordinates are Lemma 2's relative states, which the free bit cannot
+the free bit and there is no gate. The gadget's coordinates are the Write Lemma's relative states, which the free bit cannot
 change (`ncse/gates.py`).
 
 **Search.** S2a: all 124,950 ordered triples of distinct catalog parts (2 controls). S2b: 300,000 random ordered
@@ -138,8 +138,8 @@ A, B and ONE 2,592; AND, NAND, NOR, XNOR, A_AND_NOT_B and NOT_A_OR_B 12,960; A_O
 **Gadgets keep their gate inside bigger engines.** Placed as one child among others, one or two levels below the root,
 in 20 random trees each (the other children drawn from the parts with period at most 10^7; the bigger trees were
 redrawn until 20 had at most 9 bits, so every pattern could be checked),
-every gadget's controls and target behaved exactly as when it stands alone, at every write pattern. This is Theorem 2
-(locality) at work: a gadget is a sealed, reusable piece.
+every gadget's controls and target behaved exactly as when it stands alone, at every write pattern. This is the Locality Theorem
+at work: a gadget is a sealed, reusable piece.
 
 **What failed, and what that shows.** No sampled 4-part core gives AND3, OR3 or MUX. An exploratory follow-up, **not
 pre-registered** (`experiments/s3_x_and3.py`, `results/S3_x_and3.json`), asked a stronger question: for each of the
@@ -159,7 +159,8 @@ answer is never (0 cores); for MAJ3 it is 102 cores. So the obstacle is the step
 
 ## What is new here and what is borrowed
 
-* **Borrowed:** the nested engine and the proofs of Step 2 (Lemma 2, Lemma 3, Theorems 1 to 3); the CSE toolkit and
+* **Borrowed:** the nested engine and the proofs of Step 2 (the Write Lemma, the Decomposition Lemma, and the Two-State, Locality and Bit Conservation
+  Theorems); the CSE toolkit and
   the affine tick law of Phase 5 (Rotational Relationship Lab part 2); Theorem 2 (Thomas's: two admissible ticks half
   a period apart), on which all of it rests; the catalog of 51 certified parts.
 * **Checked by:** a fresh-context reviewer (Claude, Anthropic) read the whole branch before release; its wording

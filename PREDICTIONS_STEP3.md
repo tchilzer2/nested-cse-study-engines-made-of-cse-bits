@@ -34,7 +34,7 @@ difference a **wrap bit**: β_k for unit k's label, γ_k for the partial constru
 
 * **Composition law.** The configuration (leaf states up to the root's free bit) is computed in pure GF(2) from the
   tree shape, the write bits and the wrap bits: inside every little CSE, a written child with bit 1 has its carrier
-  leaves flipped (Lemma 2); at unit k, if v2(L_k) ≤ v2(L_<k) unit k's carrier leaves flip by β_k ⊕ γ_k·[equal],
+  leaves flipped (the Write Lemma); at unit k, if v2(L_k) ≤ v2(L_<k) unit k's carrier leaves flip by β_k ⊕ γ_k·[equal],
   otherwise the partial construct's carrier leaves flip by γ_k; then the node is normalised so its anchor leaf reads
   0 (`ncse.carry.predicted_config`).
 * **Canonical map.** With every wrap bit 0 the map is affine (XOR-linear); a second, independent engine that makes
@@ -65,7 +65,7 @@ of every tree.
 **Gadget.** A gate core U (a little CSE over catalog parts; its own bits are the controls) under a host part in
 V = [U, host]; V's own bit w writes the relation between U and the host (the target). If v2(host period) ≥ v2(L_U)
 the core's label wrap flips that relation, so the target becomes **w ⊕ f(controls)**, with f = the core's wrap
-function: the reversible (Toffoli) form of gate f. Coordinates are Lemma 2's relative states, which the free bit
+function: the reversible (Toffoli) form of gate f. Coordinates are the Write Lemma's relative states, which the free bit
 cannot change (`ncse/gates.py`).
 
 **Search.** S2a: all 124,950 ordered triples of distinct catalog parts as cores (2 controls). S2b: a random sample

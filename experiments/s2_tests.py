@@ -25,9 +25,9 @@ BY = {p.name: p for p in P}
 SMALL = [p for p in P if p.T <= 20000]
 
 
-# ------------------------------------------------------------------ Lemma 1: the pairwise rule
+# ------------------------------------------------------------------ the Pairwise Rule
 def rule_solutions(ps, offs):
-    """Lemma 1 as stated: per pair, d_ij must be 0 or g/2, then one GF(2) equation. Returns the solvable s."""
+    """The Pairwise Rule as stated: per pair, d_ij must be 0 or g/2, then one GF(2) equation. Returns the solvable s."""
     n = len(ps)
     eqs = []  # (i, j or None, value): s_i ^ s_j = value, or s_i = value
     for i, j in itertools.combinations(range(n), 2):
@@ -84,7 +84,7 @@ def b1(rng, n_vec):
     return dict(A)
 
 
-# ------------------------------------------------------------------ Theorem 1: full enumeration
+# ------------------------------------------------------------------ the Two-State Theorem: full enumeration
 B2_SETS = [["pair_7_19", "inner_7_97_17"], ["pair_7_19", "triple_17_19_97"], ["inner_7_97_17", "triple_17_19_97"],
            ["triple_17_19_97", "quad_17_19_97_193"], ["pair_7_19", "inner_7_97_17", "triple_17_19_97"],
            ["pair_7_19", "inner_7_97_17", "triple_17_19_97", "quad_17_19_97_193"]]
@@ -184,7 +184,7 @@ def node_list(tree):
 
 
 def b3_node(t, rng):
-    """Lemma 2 on one little CSE, checked with the engine's own coupling (Construct, direct mode)."""
+    """The Write Lemma on one little CSE, checked with the engine's own coupling (Construct, direct mode)."""
     res = Counter()
     for inner in ("zero", "random"):
         units = [k.build([rng.randint(0, 1) if inner == "random" else 0 for _ in range(k.n_bits())])[0] for k in t.kids]
@@ -230,7 +230,7 @@ def tree_tests(tree, rng):
                 s = leaf_view(leaves, lo, X)
                 s1 = leaf_view(leaves, lo, X + root.T // 2)
                 rows[b] = (s, tuple(x ^ y for x, y in zip(s, s1)), root.T)
-                for rc in recs:  # Lemma 3
+                for rc in recs:  # the Decomposition Lemma
                     U = rc["f"]
                     idx = rc["leaves"]
                     sub = [leaves[i] for i in idx]
